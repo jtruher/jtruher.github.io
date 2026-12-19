@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color, gradients and blending</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Color, gradients and blending</h1>
+<p class="lede">Shapes, text and symbols each have a fill and a stroke, and every layer has an opacity and a blend mode. The canvas has a background of its own.</p>
+
+<h2 id="pick">Pick a color</h2>
+<p>Click a color well in the inspector to open the Colors window. Besides its wheels, sliders and palettes, it has a magnifying glass that picks up a color from anywhere on screen.</p>
+
+<h2 id="fill">Fills</h2>
+<p>In a layer's <strong>Fill &amp; Stroke</strong> section, or the <strong>Canvas</strong> section with nothing selected, choose <strong>Solid</strong> for one color or <strong>Gradient</strong> for a blend of several.</p>
+
+<h2 id="gradients">Gradients</h2>
+<ul>
+  <li><strong>Style</strong> is <strong>Linear</strong>, a blend in one direction, or <strong>Radial</strong>, a blend outwards from the middle.</li>
+  <li><strong>Angle</strong> turns a linear gradient.</li>
+  <li>Each <strong>stop</strong> is a color and where it sits along the gradient. Its color well is at the left of its row and the slider sets its place. Click <strong>Add Stop</strong> for another, or the remove button beside a stop to take it away.</li>
+</ul>
+<figure><img src="images/gradient.png" width="300" height="726" alt="The inspector for a text layer filled with a linear gradient from blue to violet, with a color well and a location for each stop."></figure>
+
+<h2 id="stroke">Strokes</h2>
+<p>Set a <strong>Stroke</strong> color and a <strong>Stroke Width</strong> to outline a layer. A shape's stroke runs along its edge, text's runs round each letter, and a symbol's is an outline the same width all the way round. A width of 0 means no stroke. The slider goes to 20; type a number into the field for more.</p>
+
+<h2 id="opacity">Opacity and background</h2>
+<p>In the <strong>Appearance</strong> section, <strong>Opacity</strong> makes a whole layer see-through, and <strong>Background</strong> fills the layer's frame with a color behind its content.</p>
+
+<h2 id="blend">Blend modes</h2>
+<p><strong>Blend Mode</strong> decides how a layer combines with what's beneath it: <strong>Normal</strong>, <strong>Multiply</strong>, <strong>Screen</strong>, <strong>Overlay</strong>, <strong>Darken</strong>, <strong>Lighten</strong>, <strong>Soft Light</strong>, <strong>Hard Light</strong>, <strong>Plus Darker</strong> or <strong>Plus Lighter</strong>.</p>
+<p>An icon set bakes the blending into its images. An Icon Composer file keeps each layer separate and tells Icon Composer the mode, so the system does the blending.</p>
+
+<h2 id="merge">Merge Into Layer Below</h2>
+<p>This setting only matters when you export for Icon Composer. Each layer there becomes its own pane of glass, and two overlapping panes show a seam where they cross. Turn on <strong>Merge Into Layer Below</strong> to export a layer as part of the one beneath it, so the two read as a single shape.</p>
+
+<h2 id="versions">Dark and tinted colors</h2>
+<p>Colors, opacity, blend modes and visibility can each be different in the Dark and Tinted versions of the icon. See <a href="appearances.html">Dark and tinted icons</a>.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

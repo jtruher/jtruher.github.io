@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export your icon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Export your icon</h1>
+<p class="lede">Iconoclastic exports two ways: an icon set of finished images for an Xcode asset catalog, or an Icon Composer file that keeps the layers apart so the system can give them Liquid Glass.</p>
+
+<h2 id="which">Which to choose</h2>
+<ul>
+  <li>If you build your app with Xcode 26 or later, export for <strong>Icon Composer</strong>. The icon gets Liquid Glass and the system's dark, tinted and clear looks on iOS 26 and macOS 26, and Xcode makes the images earlier systems need from the same file, with the glass drawn in.</li>
+  <li>Export an <strong>icon set</strong> for an earlier Xcode, or when you want earlier systems to show exactly the dark and tinted versions you designed.</li>
+</ul>
+
+<h2 id="iconset">Export an icon set</h2>
+<p>Choose <span class="menu">File ▸ Export Icon Set…</span> (<kbd>⌘E</kbd>), or click <strong>Export</strong> in the toolbar, and choose where to save it. You get an <code>AppIcon.appiconset</code> folder holding every size iOS and macOS ask for, and the list that tells Xcode which is which. If the document has <a href="appearances.html">Dark or Tinted</a> versions, their images are in it too.</p>
+<p>The iOS images are square and opaque, because iOS rounds the corners itself. The macOS images have the rounded shape and margin of a Mac icon drawn in, as macOS expects.</p>
+<p>To use it, drag the folder into your app's asset catalog in Xcode, replacing the existing AppIcon.</p>
+
+<h2 id="iconcomposer">Export for Icon Composer</h2>
+<p>Choose <span class="menu">File ▸ Export Icon Composer…</span> (<kbd>⇧⌘E</kbd>) and choose where to save it. You get a <code>.icon</code> file, which Xcode builds into an app's icon directly and Icon Composer opens for further work.</p>
+<ul>
+  <li>The canvas background becomes the icon's background, and the layers sit above it on transparency. The system supplies the icon's shape.</li>
+  <li>Each <a href="layers.html#groups">group</a> at the top level becomes an Icon Composer group, with its <a href="inspector.html#glass">Liquid Glass</a> settings. Layers outside any group are gathered into groups of their own, keeping their place in the stack between the groups you made.</li>
+  <li>Blend modes are passed on for the system to apply. Layers set to <a href="color.html#merge">Merge Into Layer Below</a> are exported as part of the layer beneath them.</li>
+  <li>Only the Any version is written. The system makes the dark, tinted and clear versions itself.</li>
+</ul>
+
+<h3 id="differences">When the export differs from the canvas</h3>
+<p>A few things on the canvas can't be carried into an Icon Composer file exactly. When that happens, Iconoclastic says so once the file is saved:</p>
+<ul>
+  <li><strong>Dark and tinted changes aren't exported.</strong> Icon Composer makes those versions from the Any one.</li>
+  <li><strong>Filters can't reach the background,</strong> which is exported apart from the layers. If a filter should change the background, put a full-size shape at the bottom of the document instead.</li>
+  <li><strong>Blend modes below a filter</strong> are blended against transparency rather than the background, because the layers under a filter are flattened together.</li>
+</ul>
+
+<h2 id="preview">See it as Icon Composer will</h2>
+<p>Choose <span class="menu">View ▸ Icon Composer Preview</span> (<kbd>⌥⌘P</kbd>) to open a window showing the document drawn by Icon Composer's own renderer, glass and all. Choose iOS or macOS, and the version to show: Default, Dark, Tinted Light, Tinted Dark, Clear Light or Clear Dark. It updates as you edit, and lists anything the export can't carry over.</p>
+<p>The preview uses the copy of Icon Composer that comes with Xcode 26 or later. Without Xcode installed, it says so instead.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

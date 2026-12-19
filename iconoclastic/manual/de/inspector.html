@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Inspektor</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic-Hilfe</a></nav>
+<h1 id="top">Der Inspektor</h1>
+<p class="lede">Der Bereich rechts zeigt die Einstellungen der Auswahl, in Abschnitten. Welche Abschnitte erscheinen, hängt von der Art der Ebene ab.</p>
+
+<h2 id="numbers">Zahlen eingeben</h2>
+<p>Neben jedem Schieberegler steht ein Feld. Gib eine Zahl ein und drücke <kbd>Return</kbd> oder <kbd>Tab</kbd>. Die Einheit kannst du weglassen: <code>45</code> in einem Winkelfeld bedeutet 45°. Eine Zahl außerhalb dessen, was eine Einstellung erlaubt, wird in den Bereich geholt: Eine Deckkraft über 100 % wird zu 100 %, ein Winkel von 370° zu 10°. Manche Felder reichen weiter als ihre Schieberegler. Eine Schriftgröße oder eine Größe lässt sich bis 4096 eingeben.</p>
+<p>Jede Änderung lässt sich mit <span class="menu">Bearbeiten ▸ Widerrufen</span> (<kbd>⌘Z</kbd>) widerrufen. Das Ziehen eines Schiebereglers ist ein Schritt.</p>
+
+<h2 id="appearance-picker">Icon-Erscheinungsbild</h2>
+<p>Ganz oben: <strong>Standard</strong>, <strong>Dunkel</strong> oder <strong>Getönt</strong>, die Version des Icons, die die Arbeitsfläche zeigt und der Inspektor bearbeitet. Siehe <a href="appearances.html">Dunkle und getönte Icons</a>.</p>
+
+<h2 id="canvas">Arbeitsfläche</h2>
+<p>Erscheint, wenn nichts ausgewählt ist.</p>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Füllung</td><td>Einfarbig oder Verlauf: der Hintergrund hinter allen Ebenen.</td></tr>
+  <tr><td>Farbe oder die Zeilen eines Verlaufs</td><td>Siehe <a href="color.html#gradients">Verläufe</a>.</td></tr>
+  <tr><td>Auf Standard zurücksetzen</td><td>Verwirft in der dunklen oder getönten Version deren Hintergrund, sodass sie wieder „Standard“ folgt.</td></tr>
+</table>
+
+<h2 id="layer">Ebene</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Name</td><td>Der Name in der Ebenenliste. Sind mehrere Ebenen ausgewählt, steht dort „Mehrere Ebenen“ und er lässt sich nicht ändern, denn jede behält ihren eigenen Namen.</td></tr>
+  <tr><td>Sichtbar</td><td>Ob die Ebene gezeichnet und exportiert wird, in der Version, die du bearbeitest.</td></tr>
+  <tr><td>Geschützt</td><td>Verhindert, dass die Ebene auf der Arbeitsfläche bewegt, skaliert oder gedreht wird.</td></tr>
+</table>
+
+<h2 id="transform">Transformation</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Position</td><td>X und Y der Mitte der Ebene, von der oberen linken Ecke der Arbeitsfläche aus.</td></tr>
+  <tr><td>Größe</td><td>Breite und Höhe des Rahmens der Ebene, bevor sie gedreht wird.</td></tr>
+  <tr><td>Drehung</td><td>Der Winkel im Uhrzeigersinn, von 0° bis 359°.</td></tr>
+  <tr><td>Spiegeln</td><td>Spiegelt die Auswahl von links nach rechts oder von oben nach unten, wie <a href="layers.html#arrange">Ebene ▸ Spiegeln</a>. Der Inhalt einer gespiegelten Ebene wird gespiegelt gezeichnet, und ihre Drehung geht in die andere Richtung.</td></tr>
+</table>
+
+<h2 id="appearance">Erscheinungsbild</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Hintergrund</td><td>Eine Farbe, die den Rahmen der Ebene hinter ihrem Inhalt füllt.</td></tr>
+  <tr><td>Deckkraft</td><td>Wie durchscheinend die ganze Ebene ist.</td></tr>
+  <tr><td>Füllmethode</td><td>Wie sich die Ebene mit dem verbindet, was unter ihr liegt. Siehe <a href="color.html#blend">Füllmethoden</a>.</td></tr>
+  <tr><td>Mit Ebene darunter verbinden</td><td>Für den Export für Icon Composer: exportiert die Ebene als Teil der Ebene darunter. Siehe <a href="color.html#merge">Mit Ebene darunter verbinden</a>.</td></tr>
+</table>
+
+<h2 id="text">Text</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Inhalt</td><td>Die Wörter. Drücke <kbd>Return</kbd> für eine neue Zeile.</td></tr>
+  <tr><td>Schrift</td><td>Jede auf deinem Mac installierte Schrift, mit ihrem Namen in deiner Sprache, wo sie einen hat.</td></tr>
+  <tr><td>Schriftgröße</td><td>In Punkt. Gib bei Bedarf mehr als die 512 des Schiebereglers ein.</td></tr>
+</table>
+
+<h2 id="image">Bild</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Bild</td><td><strong>Auswählen …</strong> ersetzt das Bild.</td></tr>
+  <tr><td>Skalierung</td><td>„Einpassen“ zeigt das ganze Bild im Rahmen; „Füllen“ füllt den Rahmen und schneidet ab, was übersteht.</td></tr>
+  <tr><td>Pixelwiederholung</td><td>Skaliert ohne Glättung und erhält die harten Kanten von Pixel-Art.</td></tr>
+</table>
+
+<h2 id="symbol">Symbol</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Symbol</td><td><strong>Auswählen …</strong> öffnet die Symbolauswahl.</td></tr>
+  <tr><td>Strichstärke</td><td>Wie kräftig die Linien des Symbols sind, von Ultraleicht bis Schwarz.</td></tr>
+  <tr><td>Darstellung</td><td>Monochrom, Hierarchisch, Palette oder Mehrfarbig. Siehe <a href="layer-kinds.html#symbols">Symbole</a>.</td></tr>
+</table>
+
+<h2 id="shape">Form</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Typ</td><td>Rechteck, Abgerundetes Rechteck, Kreis, Ellipse, Kapsel, Dreieck, Polygon, Ring oder Linie.</td></tr>
+  <tr><td>Eckenradius</td><td>Nur bei „Abgerundetes Rechteck“.</td></tr>
+  <tr><td>Seiten</td><td>Nur bei „Polygon“: 3 bis 12.</td></tr>
+  <tr><td>Innenradius</td><td>Nur bei „Ring“: das Loch, als Anteil an der Größe des Rings.</td></tr>
+  <tr><td>Startwinkel, Endwinkel</td><td>Nur bei „Ring“: zeichnet einen Teil des Rings, als Bogen.</td></tr>
+</table>
+<p>Eine Linie hat statt „Füllung &amp; Kontur“ einen Abschnitt <strong>Linie</strong> mit ihrer <strong>Farbe</strong> und <strong>Dicke</strong>.</p>
+
+<h2 id="fill-stroke">Füllung &amp; Kontur</h2>
+<p>Für Formen, Text und Symbole. <strong>Füllung</strong> ist „Einfarbig“ oder „Verlauf“; dann die Farbe oder die Zeilen des Verlaufs; dann <strong>Kontur</strong>, ihre Farbe, und <strong>Konturstärke</strong>. Siehe <a href="color.html">Farbe, Verläufe und Füllmethoden</a>.</p>
+<p>Ein Symbol mit der Darstellung „Palette“ hat hier außerdem die Farben <strong>Sekundär</strong> und <strong>Tertiär</strong> für seine anderen Teile, und seine einfarbige Füllung heißt <strong>Primär</strong>.</p>
+
+<h2 id="filter">Filter</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Typ</td><td>Welcher Filter. Die Liste steht unter <a href="layer-kinds.html#filters">Filter</a>.</td></tr>
+  <tr><td>Intensität, Radius, Winkel, Farbe</td><td>Diejenigen davon, die der gewählte Filter verwendet.</td></tr>
+</table>
+
+<h2 id="group">Gruppe</h2>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Enthält</td><td>Wie viele Ebenen in der Gruppe sind.</td></tr>
+  <tr><td>Gruppierung aufheben</td><td>Nimmt die Ebenen aus der Gruppe und entfernt sie.</td></tr>
+</table>
+
+<h2 id="glass">Liquid Glass</h2>
+<p>Erscheint bei Gruppen auf oberster Ebene. Diese Einstellungen werden in eine Icon Composer-Datei geschrieben, wo Icon Composer und das System das Glas zeichnen. Die Arbeitsfläche zeigt es nicht: Wähle <span class="menu">Darstellung ▸ Icon Composer-Vorschau</span>, um es zu sehen.</p>
+<table class="fields">
+  <tr><th>Einstellung</th><th>Was sie bewirkt</th></tr>
+  <tr><td>Glanzlichter</td><td>Die helle Kante, die um die Gruppe gezeichnet wird.</td></tr>
+  <tr><td>Platzierung</td><td>Automatisch, Innen oder Außen: ob das Glanzlicht knapp innerhalb oder knapp außerhalb des Rands der Gruppe liegt. Nur das Design dieses Jahres zeichnet den Unterschied.</td></tr>
+  <tr><td>Lichtbrechung</td><td>Bricht, was hinter der Gruppe liegt, und nimmt dessen Farbe und Form auf.</td></tr>
+  <tr><td>Stärke</td><td>Wie stark sie bricht.</td></tr>
+  <tr><td>Tiefe</td><td>Von einer Brechung nur an den Rändern bis zu einer Linse über die ganze Gruppe.</td></tr>
+</table>
+
+<footer><a href="index.html">Iconoclastic-Hilfe</a></footer>
+</main>
+</body>
+</html>

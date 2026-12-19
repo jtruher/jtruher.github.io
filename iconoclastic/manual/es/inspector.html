@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El inspector</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">El inspector</h1>
+<p class="lede">El panel de la derecha muestra los ajustes de lo que está seleccionado, en secciones. Las secciones que aparecen dependen del tipo de capa.</p>
+
+<h2 id="numbers">Escribir números</h2>
+<p>Cada regulador tiene un campo al lado. Escribe un número y pulsa <kbd>Retorno</kbd> o <kbd>Tab</kbd>. Puedes omitir la unidad: <code>45</code> en un campo de ángulo significa 45°. Un número fuera de lo que admite un ajuste se ajusta al intervalo: una opacidad mayor del 100 % se queda en el 100 %, y un ángulo de 370° pasa a 10°. Algunos campos llegan más lejos que sus reguladores. Un tamaño de letra o un tamaño se pueden escribir hasta 4096.</p>
+<p>Cualquier cambio se puede deshacer con <span class="menu">Edición ▸ Deshacer</span> (<kbd>⌘Z</kbd>). Arrastrar un regulador es un solo paso.</p>
+
+<h2 id="appearance-picker">Apariencia del icono</h2>
+<p>Arriba del todo: <strong>Estándar</strong>, <strong>Oscuro</strong> o <strong>Tintado</strong>, la versión del icono que muestra el lienzo y edita el inspector. Consulta <a href="appearances.html">Iconos oscuros y tintados</a>.</p>
+
+<h2 id="canvas">Lienzo</h2>
+<p>Aparece cuando no hay nada seleccionado.</p>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Relleno</td><td>Sólido o Degradado: el fondo detrás de todas las capas.</td></tr>
+  <tr><td>Color, o las filas de un degradado</td><td>Consulta <a href="color.html#gradients">Degradados</a>.</td></tr>
+  <tr><td>Restablecer a Estándar</td><td>En la versión oscura o tintada, descarta el fondo de esa versión para que vuelva a seguir a Estándar.</td></tr>
+</table>
+
+<h2 id="layer">Capa</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Nombre</td><td>El nombre en la lista de capas. Con varias capas seleccionadas indica «Varias capas» y no se puede cambiar, porque cada una conserva su propio nombre.</td></tr>
+  <tr><td>Visible</td><td>Si la capa se dibuja y se exporta, en la versión que estás editando.</td></tr>
+  <tr><td>Bloqueada</td><td>Impide que la capa se mueva, cambie de tamaño o gire en el lienzo.</td></tr>
+</table>
+
+<h2 id="transform">Transformación</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Posición</td><td>X e Y del centro de la capa, desde la esquina superior izquierda del lienzo.</td></tr>
+  <tr><td>Tamaño</td><td>Ancho y alto del marco de la capa antes de girarla.</td></tr>
+  <tr><td>Rotación</td><td>El ángulo, en el sentido de las agujas del reloj, de 0° a 359°.</td></tr>
+  <tr><td>Voltear</td><td>Refleja la selección de izquierda a derecha, o de arriba abajo, como hace <a href="layers.html#arrange">Capa ▸ Voltear</a>. El contenido de una capa volteada se dibuja reflejado, y su rotación gira en sentido contrario.</td></tr>
+</table>
+
+<h2 id="appearance">Apariencia</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Fondo</td><td>Un color que llena el marco de la capa detrás de su contenido.</td></tr>
+  <tr><td>Opacidad</td><td>Lo translúcida que es la capa entera.</td></tr>
+  <tr><td>Modo de fusión</td><td>Cómo se combina la capa con lo que tiene debajo. Consulta <a href="color.html#blend">Modos de fusión</a>.</td></tr>
+  <tr><td>Combinar con la capa inferior</td><td>Para exportar a Icon Composer: exporta la capa como parte de la de debajo. Consulta <a href="color.html#merge">Combinar con la capa inferior</a>.</td></tr>
+</table>
+
+<h2 id="text">Texto</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Contenido</td><td>Las palabras. Pulsa <kbd>Retorno</kbd> para una línea nueva.</td></tr>
+  <tr><td>Tipo de letra</td><td>Cualquier tipo de letra instalado en tu Mac, con su nombre en tu idioma cuando lo tiene.</td></tr>
+  <tr><td>Tamaño de letra</td><td>En puntos. Escribe más de los 512 del regulador si lo necesitas.</td></tr>
+</table>
+
+<h2 id="image">Imagen</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Imagen</td><td><strong>Elegir…</strong> sustituye la imagen.</td></tr>
+  <tr><td>Escalado</td><td>Ajustar muestra la imagen entera dentro del marco; Rellenar llena el marco y recorta lo que sobra.</td></tr>
+  <tr><td>Por aproximación</td><td>Escala sin suavizar, conservando los bordes nítidos del pixel art.</td></tr>
+</table>
+
+<h2 id="symbol">Símbolo</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Símbolo</td><td><strong>Elegir…</strong> abre el selector de símbolos.</td></tr>
+  <tr><td>Peso</td><td>Lo gruesas que son las líneas del símbolo, de Ultrafino a Negro.</td></tr>
+  <tr><td>Representación</td><td>Monocromo, Jerárquico, Paleta o Multicolor. Consulta <a href="layer-kinds.html#symbols">Símbolos</a>.</td></tr>
+</table>
+
+<h2 id="shape">Forma</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Tipo</td><td>Rectángulo, Rectángulo redondeado, Círculo, Elipse, Cápsula, Triángulo, Polígono, Anillo o Línea.</td></tr>
+  <tr><td>Radio de esquina</td><td>Solo en Rectángulo redondeado.</td></tr>
+  <tr><td>Lados</td><td>Solo en Polígono: de 3 a 12.</td></tr>
+  <tr><td>Radio interior</td><td>Solo en Anillo: el hueco, como proporción del tamaño del anillo.</td></tr>
+  <tr><td>Ángulo inicial, Ángulo final</td><td>Solo en Anillo: dibuja parte del anillo, como un arco.</td></tr>
+</table>
+<p>Una línea tiene una sección <strong>Línea</strong> en lugar de Relleno y trazo, con su <strong>Color</strong> y su <strong>Grosor</strong>.</p>
+
+<h2 id="fill-stroke">Relleno y trazo</h2>
+<p>Para formas, texto y símbolos. <strong>Relleno</strong> es Sólido o Degradado; después el color o las filas del degradado; después <strong>Trazo</strong>, su color, y <strong>Grosor del trazo</strong>. Consulta <a href="color.html">Color, degradados y fusión</a>.</p>
+<p>Un símbolo con la representación Paleta también tiene aquí los colores <strong>Secundario</strong> y <strong>Terciario</strong> para sus otras partes, y su relleno sólido se llama <strong>Primario</strong>.</p>
+
+<h2 id="filter">Filtro</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Tipo</td><td>Qué filtro. Consulta <a href="layer-kinds.html#filters">Filtros</a> para ver la lista.</td></tr>
+  <tr><td>Intensidad, Radio, Ángulo, Color</td><td>Los que use el filtro elegido.</td></tr>
+</table>
+
+<h2 id="group">Grupo</h2>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Contiene</td><td>Cuántas capas hay en el grupo.</td></tr>
+  <tr><td>Desagrupar</td><td>Saca las capas del grupo y lo elimina.</td></tr>
+</table>
+
+<h2 id="glass">Liquid Glass</h2>
+<p>Aparece en los grupos del nivel superior. Estos ajustes se escriben en un archivo de Icon Composer, donde Icon Composer y el sistema dibujan el cristal. El lienzo no lo muestra: elige <span class="menu">Visualización ▸ Vista previa de Icon Composer</span> para verlo.</p>
+<table class="fields">
+  <tr><th>Ajuste</th><th>Qué hace</th></tr>
+  <tr><td>Reflejos especulares</td><td>El borde brillante que se dibuja alrededor del grupo.</td></tr>
+  <tr><td>Ubicación</td><td>Automático, Dentro o Fuera: si el reflejo queda justo dentro del borde del grupo o justo fuera. Solo el diseño de este año dibuja la diferencia.</td></tr>
+  <tr><td>Refracción</td><td>Curva lo que hay detrás del grupo, tomando su color y su forma.</td></tr>
+  <tr><td>Fuerza</td><td>Cuánto se curva.</td></tr>
+  <tr><td>Profundidad</td><td>Desde una curvatura solo en los bordes hasta una lente sobre todo el grupo.</td></tr>
+</table>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

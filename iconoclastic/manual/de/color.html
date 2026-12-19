@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farbe, Verläufe und Füllmethoden</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic-Hilfe</a></nav>
+<h1 id="top">Farbe, Verläufe und Füllmethoden</h1>
+<p class="lede">Formen, Text und Symbole haben jeweils eine Füllung und eine Kontur, und jede Ebene hat eine Deckkraft und eine Füllmethode. Die Arbeitsfläche hat einen eigenen Hintergrund.</p>
+
+<h2 id="pick">Eine Farbe wählen</h2>
+<p>Klicke im Inspektor auf ein Farbfeld, um das Fenster „Farben“ zu öffnen. Neben Farbkreisen, Schiebereglern und Paletten hat es eine Lupe, mit der du eine Farbe von einer beliebigen Stelle auf dem Bildschirm aufnimmst.</p>
+
+<h2 id="fill">Füllungen</h2>
+<p>Wähle im Abschnitt <strong>Füllung &amp; Kontur</strong> einer Ebene, oder im Abschnitt <strong>Arbeitsfläche</strong>, wenn nichts ausgewählt ist, <strong>Einfarbig</strong> für eine Farbe oder <strong>Verlauf</strong> für einen Übergang zwischen mehreren.</p>
+
+<h2 id="gradients">Verläufe</h2>
+<ul>
+  <li><strong>Stil</strong> ist <strong>Linear</strong>, ein Übergang in eine Richtung, oder <strong>Radial</strong>, ein Übergang von der Mitte nach außen.</li>
+  <li><strong>Winkel</strong> dreht einen linearen Verlauf.</li>
+  <li>Jeder <strong>Farbpunkt</strong> ist eine Farbe und die Stelle, an der sie im Verlauf liegt. Sein Farbfeld steht links in seiner Zeile, und der Schieberegler legt seine Stelle fest. Klicke auf <strong>Farbpunkt hinzufügen</strong> für einen weiteren oder auf die Taste zum Entfernen neben einem Farbpunkt, um ihn zu löschen.</li>
+</ul>
+<figure><img src="images/gradient.png" width="350" height="725" alt="Der Inspektor für eine Textebene, gefüllt mit einem linearen Verlauf von Blau nach Violett, mit einem Farbfeld und einer Position für jeden Farbpunkt."></figure>
+
+<h2 id="stroke">Konturen</h2>
+<p>Lege eine Farbe für die <strong>Kontur</strong> und eine <strong>Konturstärke</strong> fest, um eine Ebene zu umranden. Die Kontur einer Form verläuft an ihrem Rand, die von Text um jeden Buchstaben, und die eines Symbols ist ein Umriss, der rundum gleich breit ist. Eine Stärke von 0 bedeutet keine Kontur. Der Schieberegler reicht bis 20; gib für mehr eine Zahl in das Feld ein.</p>
+
+<h2 id="opacity">Deckkraft und Hintergrund</h2>
+<p>Im Abschnitt <strong>Erscheinungsbild</strong> macht <strong>Deckkraft</strong> eine ganze Ebene durchscheinend, und <strong>Hintergrund</strong> füllt den Rahmen der Ebene hinter ihrem Inhalt mit einer Farbe.</p>
+
+<h2 id="blend">Füllmethoden</h2>
+<p>Die <strong>Füllmethode</strong> bestimmt, wie sich eine Ebene mit dem verbindet, was unter ihr liegt: <strong>Normal</strong>, <strong>Multiplizieren</strong>, <strong>Negativ multiplizieren</strong>, <strong>Ineinanderkopieren</strong>, <strong>Abdunkeln</strong>, <strong>Aufhellen</strong>, <strong>Weiches Licht</strong>, <strong>Hartes Licht</strong>, <strong>Plus dunkler</strong> oder <strong>Plus heller</strong>.</p>
+<p>Ein Icon-Set rechnet die Füllmethoden in seine Bilder ein. Eine Icon Composer-Datei hält jede Ebene getrennt und teilt Icon Composer die Füllmethode mit, sodass das System die Ebenen verbindet.</p>
+
+<h2 id="merge">Mit Ebene darunter verbinden</h2>
+<p>Diese Einstellung ist nur wichtig, wenn du für Icon Composer exportierst. Dort wird jede Ebene zu einer eigenen Glasscheibe, und zwei überlappende Scheiben zeigen eine Naht, wo sie sich kreuzen. Schalte <strong>Mit Ebene darunter verbinden</strong> ein, um eine Ebene als Teil der Ebene darunter zu exportieren, sodass die beiden als eine Form wirken.</p>
+
+<h2 id="versions">Dunkle und getönte Farben</h2>
+<p>Farben, Deckkraft, Füllmethoden und Sichtbarkeit können in der dunklen und der getönten Version des Icons jeweils anders sein. Siehe <a href="appearances.html">Dunkle und getönte Icons</a>.</p>
+
+<footer><a href="index.html">Iconoclastic-Hilfe</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dein erstes Icon</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic-Hilfe</a></nav>
+<h1 id="top">Dein erstes Icon</h1>
+<p class="lede">Ein Icon ist ein Stapel von Ebenen auf einer quadratischen Arbeitsfläche. Hier erfährst du, wie du eines gestaltest und in Xcode bringst.</p>
+
+<h2 id="window">Das Fenster</h2>
+<p>Jedes Dokument öffnet sich in einem Fenster mit drei Bereichen:</p>
+<ul>
+  <li><strong>Ebenen</strong>, links, listet alle Ebenen auf, die oberste zuerst.</li>
+  <li><strong>Die Arbeitsfläche</strong>, in der Mitte, zeigt das Icon. Das Schachbrettmuster zeigt, wo das Icon transparent ist.</li>
+  <li><strong>Der Inspektor</strong>, rechts, zeigt die Einstellungen der Auswahl. Ist nichts ausgewählt, zeigt er den Hintergrund der Arbeitsfläche.</li>
+</ul>
+<figure><img src="images/window.png" width="704" height="521" alt="Das Iconoclastic-Fenster: links die Ebenenliste, in der Mitte die Arbeitsfläche mit der ausgewählten Ebene „Ausreißer“, rechts der Inspektor mit ihren Einstellungen."></figure>
+<p>Iconoclastic öffnet beim Start ein neues Dokument. Für ein weiteres wählst du <span class="menu">Ablage ▸ Neu</span> (<kbd>⌘N</kbd>).</p>
+
+<h2 id="background">Den Hintergrund festlegen</h2>
+<p>Ist nichts ausgewählt, legt der Abschnitt <strong>Arbeitsfläche</strong> im Inspektor fest, was hinter allen Ebenen liegt. Wähle <strong>Einfarbig</strong> oder <strong>Verlauf</strong> und dann die Farbe oder die Farben des Verlaufs. Klicke auf eine leere Stelle der Arbeitsfläche oder drücke <kbd>Esc</kbd>, um nichts auszuwählen.</p>
+
+<h2 id="add">Ebenen hinzufügen</h2>
+<p>Füge eine Ebene über die Symbolleiste oder das Menü <span class="menu">Einfügen</span> hinzu: <strong>Form</strong>, <strong>Text</strong>, <strong>Symbol</strong>, <strong>Bild …</strong> oder <strong>Filter</strong>. Eine neue Ebene kommt ganz nach oben, in die Mitte der Arbeitsfläche, und ist ausgewählt, sodass du sie gleich ändern kannst. Du kannst auch Bilddateien auf die Arbeitsfläche ziehen oder ein Bild einsetzen, das du in einer anderen App kopiert hast.</p>
+<p>Was jede Art kann, steht unter <a href="layer-kinds.html">Formen, Text, Symbole, Bilder und Filter</a>.</p>
+
+<h2 id="arrange">Ebenen anordnen</h2>
+<ul>
+  <li>Ziehe eine Ebene auf der Arbeitsfläche, um sie zu bewegen. Sie rastet an den Rändern und der Mitte der Arbeitsfläche und an anderen Ebenen ein. Mit den Pfeiltasten bewegst du sie Punkt für Punkt.</li>
+  <li>Ziehe einen Griff an ihrem Rahmen, um ihre Größe zu ändern, oder den runden Griff darüber, um sie zu drehen.</li>
+  <li>Ziehe Zeilen in der Ebenenliste, um Ebenen vor oder hinter andere zu legen.</li>
+  <li>Gib genaue Zahlen in die Felder des Inspektors ein: Position, Größe, Drehung, Deckkraft und so weiter.</li>
+</ul>
+<p>Mehr dazu unter <a href="canvas.html">Auf der Arbeitsfläche arbeiten</a> und <a href="layers.html">Ebenen und Gruppen</a>.</p>
+
+<h2 id="appearances">Dunkle und getönte Versionen gestalten</h2>
+<p>iOS und macOS zeigen Icons im dunklen Modus und in der Farbe getönt, die jemand gewählt hat. Schalte die Arbeitsfläche in der Symbolleiste auf <strong>Dunkel</strong> oder <strong>Getönt</strong> und ändere dort die Farben; diese Änderungen gelten nur für diese Version. Siehe <a href="appearances.html">Dunkle und getönte Icons</a>.</p>
+
+<h2 id="save">Sichern</h2>
+<p>Dokumente sichern sich während der Arbeit von selbst. Wähle <span class="menu">Ablage ▸ Sichern</span> (<kbd>⌘S</kbd>), um einem neuen Dokument einen Namen und einen Ort zu geben. Um zu einem früheren Stand zurückzukehren, wähle <span class="menu">Ablage ▸ Zurücksetzen auf</span> und dann eine Version.</p>
+
+<h2 id="export">Exportieren</h2>
+<p>Wähle <span class="menu">Ablage ▸ Icon-Set exportieren …</span> (<kbd>⌘E</kbd>), um einen Ordner <code>AppIcon.appiconset</code> mit allen Größen zu erstellen, die iOS und macOS verlangen, bereit für einen Asset-Katalog in Xcode. Für Icons mit Liquid Glass wählst du stattdessen <span class="menu">Ablage ▸ Für Icon Composer exportieren …</span>. Siehe <a href="export.html">Dein Icon exportieren</a>.</p>
+
+<footer><a href="index.html">Iconoclastic-Hilfe</a></footer>
+</main>
+</body>
+</html>

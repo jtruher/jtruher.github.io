@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capas y grupos</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">Capas y grupos</h1>
+<p class="lede">La lista de capas de la izquierda muestra todas las capas, la de arriba primero. Las capas más altas en la lista se dibujan delante de las de abajo.</p>
+<figure><img src="images/layers.png" width="260" height="393" alt="La lista de capas, con los grupos Lápiz y Página abiertos y la capa Letras seleccionada."></figure>
+
+<h2 id="select">Seleccionar capas</h2>
+<ul>
+  <li>Haz clic en una capa de la lista o del lienzo para seleccionarla.</li>
+  <li>Haz clic con la tecla Mayúsculas o Comando pulsada para añadir una capa a la selección o quitarla.</li>
+  <li>Elige <span class="menu">Edición ▸ Seleccionar todo</span> (<kbd>⌘A</kbd>) para seleccionar todas las capas.</li>
+  <li>Pulsa <kbd>Esc</kbd>, elige <span class="menu">Edición ▸ Anular selección</span> (<kbd>⇧⌘A</kbd>) o haz clic en una parte vacía del lienzo para no seleccionar nada.</li>
+</ul>
+<p>Con varias capas seleccionadas, el inspector muestra los ajustes de la de arriba, y un cambio que hagas allí se aplica a todas.</p>
+
+<h2 id="rename">Renombrar una capa</h2>
+<p>Haz doble clic en su nombre en la lista, escribe y pulsa <kbd>Retorno</kbd>. O cambia el <strong>Nombre</strong> en el inspector.</p>
+
+<h2 id="order">Cambiar el orden</h2>
+<ul>
+  <li>Arrastra una capa hacia arriba o hacia abajo en la lista. Suéltala sobre un grupo para meterla dentro.</li>
+  <li>Elige <span class="menu">Capa ▸ Traer adelante</span> (<kbd>⌘]</kbd>) o <span class="menu">Capa ▸ Enviar atrás</span> (<kbd>⌘[</kbd>) para mover la capa seleccionada un puesto.</li>
+</ul>
+
+<h2 id="copy">Duplicar, copiar y pegar</h2>
+<ul>
+  <li><span class="menu">Capa ▸ Duplicar capa</span> (<kbd>⌘D</kbd>) pone una copia de la selección justo encima, un poco más abajo y a la derecha.</li>
+  <li><span class="menu">Edición ▸ Copiar</span> (<kbd>⌘C</kbd>) y <span class="menu">Edición ▸ Pegar</span> (<kbd>⌘V</kbd>) copian capas dentro de un documento o a otro. Las capas pegadas van arriba del todo y quedan seleccionadas. En otro documento aparecen donde estaban; en el mismo, se desplazan hacia abajo y a la derecha para que puedas verlas.</li>
+  <li><span class="menu">Edición ▸ Cortar</span> (<kbd>⌘X</kbd>) copia la selección y la quita.</li>
+</ul>
+<p>Al copiar un grupo se copia todo lo que contiene. Una capa copiada de dentro de un grupo se pega sola, en el nivel superior.</p>
+
+<h2 id="arrange">Alinear, distribuir y voltear</h2>
+<p>El menú <span class="menu">Capa</span> alinea y voltea la selección. Cada orden se guía por lo que una capa cubre en el lienzo, así que una capa girada se alinea por lo que ves, y un grupo se mueve como un todo.</p>
+<ul>
+  <li><span class="menu">Capa ▸ Alinear</span> alinea las capas seleccionadas por sus bordes izquierdos, sus centros, sus bordes derechos, sus bordes superiores, sus medios o sus bordes inferiores. Varias capas se alinean entre sí; una sola capa se alinea con el lienzo, así que <span class="menu">Centro</span> y <span class="menu">Medio</span> la ponen en el centro del icono.</li>
+  <li><span class="menu">Capa ▸ Distribuir</span> reparte tres o más capas de manera uniforme a lo ancho o a lo alto del lienzo. Las dos de los extremos se quedan donde están, y las demás se mueven para que los espacios entre ellas sean todos iguales.</li>
+  <li><span class="menu">Capa ▸ Voltear horizontalmente</span> y <span class="menu">Voltear verticalmente</span> reflejan la selección. Una sola capa se voltea donde está; varias, o un grupo, se voltean como un todo e intercambian sus lugares a través del centro. Los botones <a href="inspector.html#transform">Voltear</a> del inspector hacen lo mismo.</li>
+</ul>
+<p>Una capa bloqueada no se mueve, pero las demás se siguen alineando con ella. Cada orden se deshace en un paso.</p>
+
+<h2 id="delete">Eliminar capas</h2>
+<p>Pulsa <kbd>⌫</kbd> con el lienzo o la lista de capas delante, o elige <span class="menu">Capa ▸ Eliminar capa</span> (<kbd>⌘⌫</kbd>). Al eliminar un grupo se elimina lo que contiene. <span class="menu">Edición ▸ Deshacer</span> (<kbd>⌘Z</kbd>) lo recupera todo.</p>
+
+<h2 id="lock">Ocultar y bloquear</h2>
+<p>Cada fila de la lista tiene un ojo a la izquierda y un candado a la derecha. Haz clic en ellos para ocultar o bloquear esa capa.</p>
+<ul>
+  <li><span class="menu">Capa ▸ Ocultar</span> (<kbd>⇧⌘L</kbd>) oculta la selección, y la misma orden la vuelve a mostrar. Una capa oculta no se dibuja ni se exporta.</li>
+  <li><span class="menu">Capa ▸ Bloquear</span> (<kbd>⌘L</kbd>) impide que la selección se mueva, cambie de tamaño o gire en el lienzo, para que no se descoloque sin querer. Todavía puedes cambiarla en el inspector. Todo lo que hay en un grupo bloqueado queda bloqueado con él.</li>
+</ul>
+
+<h2 id="groups">Grupos</h2>
+<p>Selecciona dos o más capas del mismo nivel (todas en el nivel superior, o todas en el mismo grupo) y elige <span class="menu">Capa ▸ Agrupar</span> (<kbd>⌘G</kbd>). El grupo ocupa su lugar en la lista, con ellas dentro. Un grupo se mueve, se oculta y se bloquea como un todo.</p>
+<p>Para volver a sacar las capas, selecciona el grupo y elige <span class="menu">Capa ▸ Desagrupar</span> (<kbd>⇧⌘G</kbd>), o haz clic en <strong>Desagrupar</strong> en el inspector.</p>
+<p>Los grupos importan cuando exportas para Icon Composer. Cada grupo del nivel superior se convierte en un grupo de Icon Composer, con sus propios ajustes de <a href="inspector.html#glass">Liquid Glass</a>. Un grupo dentro de otro va con el exterior.</p>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

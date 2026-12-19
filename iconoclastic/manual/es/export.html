@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exporta tu icono</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">Exporta tu icono</h1>
+<p class="lede">Iconoclastic exporta de dos maneras: un conjunto de iconos con imágenes terminadas para un catálogo de recursos de Xcode, o un archivo de Icon Composer que mantiene las capas separadas para que el sistema pueda darles Liquid Glass.</p>
+
+<h2 id="which">Cuál elegir</h2>
+<ul>
+  <li>Si compilas tu app con Xcode 26 o posterior, exporta para <strong>Icon Composer</strong>. El icono tiene Liquid Glass y los aspectos oscuro, tintado y transparente del sistema en iOS 26 y macOS 26, y Xcode crea a partir del mismo archivo las imágenes que necesitan los sistemas anteriores, con el cristal dibujado.</li>
+  <li>Exporta un <strong>conjunto de iconos</strong> para un Xcode anterior, o cuando quieras que los sistemas anteriores muestren exactamente las versiones oscura y tintada que diseñaste.</li>
+</ul>
+
+<h2 id="iconset">Exportar un conjunto de iconos</h2>
+<p>Elige <span class="menu">Archivo ▸ Exportar conjunto de iconos…</span> (<kbd>⌘E</kbd>), o haz clic en <strong>Exportar</strong> en la barra de herramientas, y elige dónde guardarlo. Obtienes una carpeta <code>AppIcon.appiconset</code> con todos los tamaños que piden iOS y macOS, y la lista que le dice a Xcode cuál es cuál. Si el documento tiene versiones <a href="appearances.html">oscura o tintada</a>, sus imágenes también están incluidas.</p>
+<p>Las imágenes de iOS son cuadradas y opacas, porque iOS redondea las esquinas por su cuenta. Las de macOS llevan dibujados la forma redondeada y el margen de un icono de Mac, como espera macOS.</p>
+<p>Para usarlo, arrastra la carpeta al catálogo de recursos de tu app en Xcode, sustituyendo el AppIcon que haya.</p>
+
+<h2 id="iconcomposer">Exportar para Icon Composer</h2>
+<p>Elige <span class="menu">Archivo ▸ Exportar para Icon Composer…</span> (<kbd>⇧⌘E</kbd>) y dónde guardarlo. Obtienes un archivo <code>.icon</code>, que Xcode incorpora directamente como icono de una app y que Icon Composer abre para seguir trabajando.</p>
+<ul>
+  <li>El fondo del lienzo se convierte en el fondo del icono, y las capas quedan encima sobre transparencia. La forma del icono la pone el sistema.</li>
+  <li>Cada <a href="layers.html#groups">grupo</a> del nivel superior se convierte en un grupo de Icon Composer, con sus ajustes de <a href="inspector.html#glass">Liquid Glass</a>. Las capas que no están en ningún grupo se reúnen en grupos propios, conservando su lugar en la pila entre los grupos que creaste.</li>
+  <li>Los modos de fusión se transmiten para que los aplique el sistema. Las capas con <a href="color.html#merge">Combinar con la capa inferior</a> se exportan como parte de la capa de debajo.</li>
+  <li>Solo se escribe la versión Estándar. El sistema crea por sí mismo las versiones oscura, tintada y transparente.</li>
+</ul>
+
+<h3 id="differences">Cuando la exportación difiere del lienzo</h3>
+<p>Algunas cosas del lienzo no se pueden trasladar exactamente a un archivo de Icon Composer. Cuando ocurre, Iconoclastic te lo dice en cuanto se guarda el archivo:</p>
+<ul>
+  <li><strong>Los cambios oscuros y tintados no se exportan.</strong> Icon Composer crea esas versiones a partir de la Estándar.</li>
+  <li><strong>Los filtros no llegan al fondo,</strong> que se exporta aparte de las capas. Si un filtro debe cambiar el fondo, pon en su lugar una forma a tamaño completo al fondo del documento.</li>
+  <li><strong>Los modos de fusión debajo de un filtro</strong> se fusionan con la transparencia en lugar del fondo, porque las capas que hay debajo de un filtro se combinan en una.</li>
+</ul>
+
+<h2 id="preview">Verlo como lo verá Icon Composer</h2>
+<p>Elige <span class="menu">Visualización ▸ Vista previa de Icon Composer</span> (<kbd>⌥⌘P</kbd>) para abrir una ventana que muestra el documento dibujado por el propio renderizador de Icon Composer, con el cristal incluido. Elige iOS o macOS y la versión que quieres ver: Predeterminado, Oscuro, Tintado claro, Tintado oscuro, Transparente claro o Transparente oscuro. Se actualiza mientras editas y lista lo que la exportación no puede trasladar.</p>
+<p>La vista previa usa la copia de Icon Composer que viene con Xcode 26 o posterior. Si Xcode no está instalado, lo indica.</p>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shapes, text, symbols, images and filters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Shapes, text, symbols, images and filters</h1>
+<p class="lede">Every layer is one of five kinds. Add any of them from the toolbar or the <span class="menu">Insert</span> menu.</p>
+
+<h2 id="shapes">Shapes</h2>
+<p>Choose <span class="menu">Insert ▸ Shape</span> (<kbd>⌥⌘1</kbd>) to add a rectangle, then change it with the <strong>Type</strong> menu in the inspector's Shape section:</p>
+<ul>
+  <li><strong>Rectangle</strong>, <strong>Circle</strong>, <strong>Ellipse</strong>, <strong>Capsule</strong> and <strong>Triangle</strong>.</li>
+  <li><strong>Rounded Rect</strong>, with a <strong>Corner Radius</strong>.</li>
+  <li><strong>Polygon</strong>, with 3 to 12 <strong>Sides</strong>.</li>
+  <li><strong>Ring</strong>, with an <strong>Inner Radius</strong>, and a <strong>Start Angle</strong> and <strong>End Angle</strong> to make an arc of it.</li>
+  <li><strong>Line</strong>, with a <strong>Color</strong> and a <strong>Thickness</strong>.</li>
+</ul>
+<p>Shapes other than lines have a fill, which can be a solid color or a gradient, and a stroke round the edge. See <a href="color.html">Color, gradients and blending</a>.</p>
+
+<h2 id="text">Text</h2>
+<p>Choose <span class="menu">Insert ▸ Text</span> (<kbd>⌥⌘2</kbd>), then type in the <strong>Content</strong> box in the inspector. Choose a <strong>Font</strong> from any installed on your Mac, and set the <strong>Font Size</strong>. The slider goes to 512 points; type a number into the field to go larger. Dragging a corner of a text layer on the canvas scales the font with it.</p>
+<p>Text has a fill, solid or gradient, and a stroke round each letter.</p>
+
+<h2 id="symbols">Symbols</h2>
+<p>Choose <span class="menu">Insert ▸ Symbol</span> (<kbd>⌥⌘3</kbd>) to add one of Apple's SF Symbols. In the inspector's Symbol section, click <strong>Choose…</strong> to pick a different symbol, and set its <strong>Weight</strong>, from Ultra Light to Black.</p>
+<p><strong>Rendering</strong> decides how the symbol's parts are colored:</p>
+<ul>
+  <li><strong>Monochrome</strong> draws the whole symbol in its fill.</li>
+  <li><strong>Hierarchical</strong> draws its secondary parts fainter than its main one, such as the waves beside a speaker.</li>
+  <li><strong>Multicolor</strong> uses the symbol's own colors, such as a yellow sun behind a white cloud. A symbol that has none is drawn in its fill.</li>
+  <li><strong>Palette</strong> gives each part a color of your choosing: the main part takes the fill, and the inspector's Fill &amp; Stroke section adds <strong>Secondary</strong> and <strong>Tertiary</strong> colors for the others. The fill can be a gradient; the other two are solid. Like every color, they can differ in the dark and tinted appearances.</li>
+</ul>
+<p>A symbol has a fill, solid or gradient, and a stroke: an outline the width you set, all the way round the symbol.</p>
+
+<h2 id="images">Images</h2>
+<p>There are three ways to bring in a picture:</p>
+<ul>
+  <li>Choose <span class="menu">Insert ▸ Image…</span> (<kbd>⌥⌘4</kbd>) and pick one or more image files.</li>
+  <li>Drag image files from the Finder, or an image from another app, onto the canvas. They land where you drop them.</li>
+  <li>Copy an image in another app and choose <span class="menu">Edit ▸ Paste</span> (<kbd>⌘V</kbd>).</li>
+</ul>
+<p>A new image layer is framed to the picture's own proportions. The picture is saved inside the document, so the document doesn't depend on the file staying where it was.</p>
+<p>In the inspector's Image section, <strong>Choose…</strong> replaces the picture, and <strong>Scaling</strong> decides what happens when the frame's shape differs from the picture's: <strong>Aspect Fit</strong> shows all of it, and <strong>Aspect Fill</strong> fills the frame and crops the rest. Turn on <strong>Nearest Neighbor</strong> for pixel art, so it scales without being smoothed.</p>
+
+<h2 id="filters">Filters</h2>
+<p>Choose <span class="menu">Insert ▸ Filter</span> (<kbd>⌥⌘5</kbd>) to add a filter layer. A filter changes everything beneath it, inside its frame, so move, resize and turn it to choose the area it covers. Layers above it are not affected.</p>
+<p>Choose the filter with the <strong>Type</strong> menu in the inspector's Filter section:</p>
+<table class="fields">
+  <tr><th>Group</th><th>Filters</th></tr>
+  <tr><td>Blur</td><td>Gaussian Blur, Motion Blur, Zoom Blur</td></tr>
+  <tr><td>Stylize</td><td>Pixellate, Crystallize, Bloom, Edges, Comic Effect, Pointillize</td></tr>
+  <tr><td>Color</td><td>Sepia Tone, Color Invert, Grayscale, Vibrance, Color Monochrome</td></tr>
+  <tr><td>Photo Effect</td><td>Chrome, Fade, Instant, Noir, Tonal, Transfer, Process</td></tr>
+  <tr><td>Distortion</td><td>Bump Distortion, Twirl Distortion, Pinch Distortion</td></tr>
+  <tr><td>Other</td><td>Vignette, Sharpen</td></tr>
+</table>
+<p>Each filter shows the settings it uses: <strong>Intensity</strong>, <strong>Radius</strong>, <strong>Angle</strong> or <strong>Color</strong>.</p>
+
+<h2 id="groups">Groups</h2>
+<p>A group holds other layers so they move, hide and lock together. A group at the top level is also where Liquid Glass is set. See <a href="layers.html#groups">Layers and groups</a>.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

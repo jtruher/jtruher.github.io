@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trabajar en el lienzo</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">Trabajar en el lienzo</h1>
+<p class="lede">El lienzo muestra el icono tal como se exportará. Selecciona una capa en él para moverla, cambiar su tamaño o girarla directamente, con una cuadrícula encima para colocarla si quieres.</p>
+
+<h2 id="move">Mover capas</h2>
+<ul>
+  <li>Arrastra una capa seleccionada, o varias, para moverlas.</li>
+  <li>Pulsa una tecla de flecha para mover la selección un punto, o Mayúsculas y una tecla de flecha para moverla diez. Una serie de pulsaciones se deshace en un paso.</li>
+  <li>Para una posición exacta, escríbela en <strong>Posición</strong> en el inspector.</li>
+</ul>
+
+<h2 id="snap">Ajuste y guías</h2>
+<p>Mientras arrastras, una capa ajusta sus bordes y su centro a los bordes y el centro del lienzo, a otras capas, y a las líneas de la cuadrícula cuando hay una visible. Una línea muestra a qué se ha ajustado. Mantén pulsada la tecla Comando mientras arrastras para moverla libremente, sin ajuste.</p>
+
+<h2 id="grid">Cuadrículas</h2>
+<p>Elige una cuadrícula en <span class="menu">Visualización ▸ Cuadrícula</span> para dibujarla sobre el lienzo. Una cuadrícula sirve para colocar capas: nunca forma parte del icono, y sigue visible en todas las ventanas hasta que eliges <span class="menu">Ninguna</span>.</p>
+<ul>
+  <li><strong>Líneas guía</strong> es una retícula de construcción para un diseño en el centro del icono: líneas por el centro y de esquina a esquina, tres círculos, un cuadrado y un rectángulo vertical y otro horizontal. Una forma centrada en el lienzo que llena uno de ellos queda a la misma distancia del borde que las demás, lo que hace que un conjunto de iconos parezca del mismo tamaño.</li>
+  <li><strong>Cuadrada</strong> son líneas separadas un dieciseisavo del lienzo, una de cada cuatro más marcada, para alinear cosas y espaciarlas por igual.</li>
+</ul>
+<figure><img src="images/grid.png" width="407" height="407" alt="La cuadrícula Líneas guía sobre un icono: líneas por el centro y de esquina a esquina, tres círculos, un cuadrado y dos rectángulos, con una ficha seleccionada."></figure>
+<p>Las capas se ajustan a las líneas de la cuadrícula al arrastrarlas, y a los bordes de cada forma de las líneas guía, incluido el cuadrado alrededor de cada círculo.</p>
+
+<h2 id="resize">Cambiar el tamaño</h2>
+<p>Una capa seleccionada tiene tiradores en las esquinas y en el centro de cada lado. Arrastra uno para cambiar el tamaño de la capa; el lado o la esquina opuestos se quedan quietos. Mantén pulsada la tecla Mayúsculas al arrastrar una esquina para conservar las proporciones de la capa. Al arrastrar una esquina de una capa de texto, el tipo de letra se escala con ella.</p>
+
+<h2 id="rotate">Girar</h2>
+<p>Arrastra el tirador redondo de encima de una capa seleccionada para girarla sobre su centro. El ángulo aparece junto al tirador mientras arrastras. La capa se endereza cuando se acerca a un cuarto de vuelta, y si mantienes pulsada la tecla Mayúsculas gira en pasos de 15°. Para un ángulo exacto, escríbelo en <strong>Rotación</strong> en el inspector.</p>
+
+<h2 id="trackpad">Gestos del trackpad</h2>
+<ul>
+  <li>Pellizca con una capa seleccionada para cambiar su tamaño, y gira dos dedos para girarla.</li>
+  <li>Pellizca sin nada seleccionado, o con varias capas, para hacer zoom en el lienzo alrededor del punto entre tus dedos.</li>
+  <li>Desplázate con dos dedos para mover un lienzo ampliado.</li>
+</ul>
+
+<h2 id="zoom">Zoom</h2>
+<p>Una ventana nueva muestra el icono entero. Para verlo de más cerca:</p>
+<ul>
+  <li><span class="menu">Visualización ▸ Ampliar</span> (<kbd>⌘+</kbd>) y <span class="menu">Visualización ▸ Reducir</span> (<kbd>⌘−</kbd>) pasan por tamaños del 12,5 % al 800 %.</li>
+  <li><span class="menu">Visualización ▸ Tamaño real</span> (<kbd>⌘0</kbd>) muestra un punto en pantalla por cada píxel del icono a tamaño completo.</li>
+  <li><span class="menu">Visualización ▸ Ajustar a la ventana</span> (<kbd>⌘9</kbd>) vuelve a mostrar el icono entero.</li>
+</ul>
+<p>A partir del 200 %, cada píxel del icono se dibuja como un cuadrado en lugar de suavizarse, para que veas exactamente los píxeles que tendrá una exportación.</p>
+
+<h2 id="appearance">Qué versión se muestra</h2>
+<p>Los botones <strong>Estándar</strong>, <strong>Oscuro</strong> y <strong>Tintado</strong> de la barra de herramientas, y <span class="menu">Visualización ▸ Apariencia estándar</span>, <span class="menu">Apariencia oscura</span> y <span class="menu">Apariencia tintada</span> (<kbd>⌘1</kbd>, <kbd>⌘2</kbd>, <kbd>⌘3</kbd>), eligen qué versión del icono muestra el lienzo y edita el inspector. Consulta <a href="appearances.html">Iconos oscuros y tintados</a>.</p>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

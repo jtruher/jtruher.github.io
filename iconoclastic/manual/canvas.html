@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work on the canvas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Work on the canvas</h1>
+<p class="lede">The canvas shows the icon as it will export. Select a layer on it to move, resize or turn it directly, with a grid over it to place it by if you like.</p>
+
+<h2 id="move">Move layers</h2>
+<ul>
+  <li>Drag a selected layer, or several, to move them.</li>
+  <li>Press an arrow key to move the selection one point, or Shift and an arrow key to move it ten. A run of presses is one step to undo.</li>
+  <li>For an exact position, type it into <strong>Position</strong> in the inspector.</li>
+</ul>
+
+<h2 id="snap">Snapping and guides</h2>
+<p>While you drag, a layer snaps its edges and middle to the canvas's edges and middle, to other layers, and to the lines of the grid when one is showing. A line shows what it has snapped to. Hold Command while you drag to move freely, without snapping.</p>
+
+<h2 id="grid">Grids</h2>
+<p>Choose a grid from <span class="menu">View ▸ Grid</span> to draw it over the canvas. A grid is there to place layers by: it's never part of the icon, and it stays on for every window until you choose <span class="menu">None</span>.</p>
+<ul>
+  <li><strong>Keylines</strong> is a construction grid for a design in the middle of the icon: lines through the middle and across the corners, three circles, a square, and an upright and a wide rectangle. A shape centred on the canvas that fills one of them sits as far in from the edge as the others do, which keeps a set of icons looking the same size.</li>
+  <li><strong>Square</strong> is lines a sixteenth of the canvas apart, every fourth one stronger, for lining things up and spacing them evenly.</li>
+</ul>
+<figure><img src="images/grid.png" width="478" height="478" alt="The Keylines grid drawn over an icon: lines through the middle and across the corners, three circles, a square and two rectangles, with a tile selected."></figure>
+<p>Layers snap to the grid's lines as you drag them, and to the edges of each keyline shape, including the square around each circle.</p>
+
+<h2 id="resize">Resize</h2>
+<p>A selected layer has handles at its corners and the middle of each side. Drag one to resize the layer; the opposite side or corner stays put. Hold Shift while dragging a corner to keep the layer's proportions. Dragging a corner of a text layer scales its font with it.</p>
+
+<h2 id="rotate">Turn</h2>
+<p>Drag the round handle above a selected layer to turn it about its middle. The angle shows beside the handle as you drag. The layer settles square when it comes near a quarter turn, and holding Shift turns it in steps of 15°. For an exact angle, type it into <strong>Rotation</strong> in the inspector.</p>
+
+<h2 id="trackpad">Trackpad gestures</h2>
+<ul>
+  <li>Pinch with one layer selected to resize it, and twist two fingers to turn it.</li>
+  <li>Pinch with nothing selected, or several layers, to zoom the canvas about the point between your fingers.</li>
+  <li>Scroll with two fingers to move a zoomed-in canvas around.</li>
+</ul>
+
+<h2 id="zoom">Zoom</h2>
+<p>A new window fits the whole icon in view. To look closer:</p>
+<ul>
+  <li><span class="menu">View ▸ Zoom In</span> (<kbd>⌘+</kbd>) and <span class="menu">View ▸ Zoom Out</span> (<kbd>⌘−</kbd>) step through sizes from 12.5% to 800%.</li>
+  <li><span class="menu">View ▸ Actual Size</span> (<kbd>⌘0</kbd>) shows one point on screen for each pixel of the icon at its full size.</li>
+  <li><span class="menu">View ▸ Zoom to Fit</span> (<kbd>⌘9</kbd>) fits the whole icon in view again.</li>
+</ul>
+<p>At 200% and above, each pixel of the icon is drawn as a square rather than smoothed, so you see exactly the pixels an export will have.</p>
+
+<h2 id="appearance">Which version is shown</h2>
+<p>The toolbar's <strong>Any</strong>, <strong>Dark</strong> and <strong>Tinted</strong> buttons, and <span class="menu">View ▸ Any Appearance</span>, <span class="menu">Dark Appearance</span> and <span class="menu">Tinted Appearance</span> (<kbd>⌘1</kbd>, <kbd>⌘2</kbd>, <kbd>⌘3</kbd>), choose which version of the icon the canvas shows and the inspector edits. See <a href="appearances.html">Dark and tinted icons</a>.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>
