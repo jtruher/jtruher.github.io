@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your first icon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Make your first icon</h1>
+<p class="lede">An icon is a stack of layers on a square canvas. This walks through making one and getting it into Xcode.</p>
+
+<h2 id="window">The window</h2>
+<p>Each document opens in a window with three panes:</p>
+<ul>
+  <li><strong>Layers</strong>, on the left, lists every layer, topmost first.</li>
+  <li><strong>The canvas</strong>, in the middle, shows the icon. The checkerboard shows where the icon is transparent.</li>
+  <li><strong>The inspector</strong>, on the right, shows the settings of whatever is selected. With nothing selected, it shows the canvas's own background.</li>
+</ul>
+<figure><img src="images/window.png" width="704" height="519" alt="The Iconoclastic window: the layer list on the left, the canvas in the middle with the Breakout tile selected, and the inspector on the right showing its settings."></figure>
+<p>Iconoclastic opens a new document when it starts. To make another, choose <span class="menu">File ▸ New</span> (<kbd>⌘N</kbd>).</p>
+
+<h2 id="background">Set the background</h2>
+<p>With nothing selected, the inspector's <strong>Canvas</strong> section sets what is behind every layer. Choose <strong>Solid</strong> or <strong>Gradient</strong>, then pick the color or the gradient's colors. Click an empty part of the canvas, or press <kbd>Esc</kbd>, to select nothing.</p>
+
+<h2 id="add">Add layers</h2>
+<p>Add a layer from the toolbar or the <span class="menu">Insert</span> menu: <strong>Shape</strong>, <strong>Text</strong>, <strong>Symbol</strong>, <strong>Image…</strong> or <strong>Filter</strong>. A new layer goes on top, in the middle of the canvas, and is selected so you can change it straight away. You can also drag image files onto the canvas, or paste an image you copied in another app.</p>
+<p>See <a href="layer-kinds.html">Shapes, text, symbols, images and filters</a> for what each kind can do.</p>
+
+<h2 id="arrange">Arrange them</h2>
+<ul>
+  <li>Drag a layer on the canvas to move it. It snaps to the canvas's edges and middle, and to other layers. Use the arrow keys to move it a point at a time.</li>
+  <li>Drag a handle on its frame to resize it, or the round handle above it to turn it.</li>
+  <li>Drag rows in the layer list to put layers in front of or behind each other.</li>
+  <li>Type exact numbers into the inspector's fields: position, size, rotation, opacity, and so on.</li>
+</ul>
+<p>More in <a href="canvas.html">Work on the canvas</a> and <a href="layers.html">Layers and groups</a>.</p>
+
+<h2 id="appearances">Make dark and tinted versions</h2>
+<p>iOS and macOS show icons in Dark Mode and tinted to the user's chosen color. Switch the canvas to <strong>Dark</strong> or <strong>Tinted</strong> in the toolbar, then change colors there; those changes apply only to that version. See <a href="appearances.html">Dark and tinted icons</a>.</p>
+
+<h2 id="save">Save</h2>
+<p>Documents save themselves as you work. Choose <span class="menu">File ▸ Save</span> (<kbd>⌘S</kbd>) to give a new one a name and a place. To go back to an earlier state, choose <span class="menu">File ▸ Revert To</span> and pick a version.</p>
+
+<h2 id="export">Export</h2>
+<p>Choose <span class="menu">File ▸ Export Icon Set…</span> (<kbd>⌘E</kbd>) to make an <code>AppIcon.appiconset</code> with every size iOS and macOS ask for, ready to drop into an Xcode asset catalog. For icons with Liquid Glass, choose <span class="menu">File ▸ Export Icon Composer…</span> instead. See <a href="export.html">Export your icon</a>.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

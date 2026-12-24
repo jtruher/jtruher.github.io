@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crea tu primer icono</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">Crea tu primer icono</h1>
+<p class="lede">Un icono es una pila de capas sobre un lienzo cuadrado. Aquí verás cómo crear uno y llevarlo a Xcode.</p>
+
+<h2 id="window">La ventana</h2>
+<p>Cada documento se abre en una ventana con tres paneles:</p>
+<ul>
+  <li><strong>Capas</strong>, a la izquierda, lista todas las capas, la de arriba primero.</li>
+  <li><strong>El lienzo</strong>, en el centro, muestra el icono. El tablero de ajedrez muestra dónde el icono es transparente.</li>
+  <li><strong>El inspector</strong>, a la derecha, muestra los ajustes de lo que esté seleccionado. Si no hay nada seleccionado, muestra el fondo del lienzo.</li>
+</ul>
+<figure><img src="images/window.png" width="704" height="522" alt="La ventana de Iconoclastic: la lista de capas a la izquierda, el lienzo en el centro con la capa Ficha rebelde seleccionada y el inspector a la derecha con sus ajustes."></figure>
+<p>Iconoclastic abre un documento nuevo al arrancar. Para crear otro, elige <span class="menu">Archivo ▸ Nuevo</span> (<kbd>⌘N</kbd>).</p>
+
+<h2 id="background">Elegir el fondo</h2>
+<p>Sin nada seleccionado, la sección <strong>Lienzo</strong> del inspector define lo que queda detrás de todas las capas. Elige <strong>Sólido</strong> o <strong>Degradado</strong> y luego el color o los colores del degradado. Haz clic en una parte vacía del lienzo, o pulsa <kbd>Esc</kbd>, para no seleccionar nada.</p>
+
+<h2 id="add">Añadir capas</h2>
+<p>Añade una capa desde la barra de herramientas o el menú <span class="menu">Insertar</span>: <strong>Forma</strong>, <strong>Texto</strong>, <strong>Símbolo</strong>, <strong>Imagen…</strong> o <strong>Filtro</strong>. Una capa nueva se coloca arriba del todo, en el centro del lienzo, y queda seleccionada para que puedas cambiarla enseguida. También puedes arrastrar archivos de imagen al lienzo, o pegar una imagen que hayas copiado en otra app.</p>
+<p>Consulta <a href="layer-kinds.html">Formas, texto, símbolos, imágenes y filtros</a> para ver lo que puede hacer cada tipo.</p>
+
+<h2 id="arrange">Colocarlas</h2>
+<ul>
+  <li>Arrastra una capa en el lienzo para moverla. Se ajusta a los bordes y al centro del lienzo, y a otras capas. Usa las teclas de flecha para moverla punto a punto.</li>
+  <li>Arrastra un tirador de su marco para cambiar su tamaño, o el tirador redondo de encima para girarla.</li>
+  <li>Arrastra filas en la lista de capas para poner unas capas delante o detrás de otras.</li>
+  <li>Escribe números exactos en los campos del inspector: posición, tamaño, rotación, opacidad, etc.</li>
+</ul>
+<p>Más información en <a href="canvas.html">Trabajar en el lienzo</a> y <a href="layers.html">Capas y grupos</a>.</p>
+
+<h2 id="appearances">Crear versiones oscura y tintada</h2>
+<p>iOS y macOS muestran los iconos en el modo oscuro y tintados del color que elija cada persona. Cambia el lienzo a <strong>Oscuro</strong> o <strong>Tintado</strong> en la barra de herramientas y cambia allí los colores; esos cambios solo se aplican a esa versión. Consulta <a href="appearances.html">Iconos oscuros y tintados</a>.</p>
+
+<h2 id="save">Guardar</h2>
+<p>Los documentos se guardan solos mientras trabajas. Elige <span class="menu">Archivo ▸ Guardar</span> (<kbd>⌘S</kbd>) para darle a uno nuevo un nombre y una ubicación. Para volver a un estado anterior, elige <span class="menu">Archivo ▸ Volver a</span> y una versión.</p>
+
+<h2 id="export">Exportar</h2>
+<p>Elige <span class="menu">Archivo ▸ Exportar conjunto de iconos…</span> (<kbd>⌘E</kbd>) para crear un <code>AppIcon.appiconset</code> con todos los tamaños que piden iOS y macOS, listo para soltarlo en un catálogo de recursos de Xcode. Para iconos con Liquid Glass, elige en su lugar <span class="menu">Archivo ▸ Exportar para Icon Composer…</span>. Consulta <a href="export.html">Exporta tu icono</a>.</p>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

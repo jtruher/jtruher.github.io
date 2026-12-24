@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layers and groups</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Layers and groups</h1>
+<p class="lede">The layer list on the left shows every layer, topmost first. Layers higher in the list are drawn in front of the ones below.</p>
+<figure><img src="images/layers.png" width="260" height="393" alt="The layer list, with the Pencil and Page groups open and the Letters layer selected."></figure>
+
+<h2 id="select">Select layers</h2>
+<ul>
+  <li>Click a layer in the list or on the canvas to select it.</li>
+  <li>Shift-click or Command-click to add a layer to the selection, or take one out.</li>
+  <li>Choose <span class="menu">Edit ▸ Select All</span> (<kbd>⌘A</kbd>) to select every layer.</li>
+  <li>Press <kbd>Esc</kbd>, choose <span class="menu">Edit ▸ Deselect All</span> (<kbd>⇧⌘A</kbd>), or click an empty part of the canvas to select nothing.</li>
+</ul>
+<p>With several layers selected, the inspector shows the settings of the topmost one, and a change you make there applies to all of them.</p>
+
+<h2 id="rename">Rename a layer</h2>
+<p>Double-click its name in the list, type, and press <kbd>Return</kbd>. Or change <strong>Name</strong> in the inspector.</p>
+
+<h2 id="order">Change the order</h2>
+<ul>
+  <li>Drag a layer up or down the list. Drop it onto a group to put it inside.</li>
+  <li>Choose <span class="menu">Layer ▸ Bring Forward</span> (<kbd>⌘]</kbd>) or <span class="menu">Layer ▸ Send Backward</span> (<kbd>⌘[</kbd>) to move the selected layer one place.</li>
+</ul>
+
+<h2 id="copy">Duplicate, copy and paste</h2>
+<ul>
+  <li><span class="menu">Layer ▸ Duplicate Layer</span> (<kbd>⌘D</kbd>) puts a copy of the selection just above it, a little down and to the right.</li>
+  <li><span class="menu">Edit ▸ Copy</span> (<kbd>⌘C</kbd>) and <span class="menu">Edit ▸ Paste</span> (<kbd>⌘V</kbd>) copy layers within a document or to another one. Pasted layers go on top and are selected. In another document they land where they were; in the same one, they step down and to the right so you can see them.</li>
+  <li><span class="menu">Edit ▸ Cut</span> (<kbd>⌘X</kbd>) copies the selection and removes it.</li>
+</ul>
+<p>Copying a group copies everything in it. A layer copied out of a group is pasted on its own, at the top level.</p>
+
+<h2 id="arrange">Align, distribute and flip</h2>
+<p>The <span class="menu">Layer</span> menu lines up and flips the selection. Each goes by what a layer covers on the canvas, so a turned layer lines up by what you see, and a group moves as one.</p>
+<ul>
+  <li><span class="menu">Layer ▸ Align</span> lines up the selected layers by their left edges, centres, right edges, top edges, middles or bottom edges. Several layers line up with each other; one layer lines up with the canvas, so <span class="menu">Center</span> and <span class="menu">Middle</span> put it in the middle of the icon.</li>
+  <li><span class="menu">Layer ▸ Distribute</span> spaces three or more layers evenly across the canvas or down it. The two furthest out stay where they are, and the others move so the gaps between them are all the same.</li>
+  <li><span class="menu">Layer ▸ Flip Horizontally</span> and <span class="menu">Flip Vertically</span> mirror the selection. One layer flips where it is; several, or a group, flip as one, trading places across the middle. The inspector's <a href="inspector.html#transform">Flip</a> buttons do the same.</li>
+</ul>
+<p>A locked layer doesn't move, but the others still line up with it. Each command is one step to undo.</p>
+
+<h2 id="delete">Delete layers</h2>
+<p>Press <kbd>Delete</kbd> with the canvas or the layer list in front, or choose <span class="menu">Layer ▸ Delete Layer</span> (<kbd>⌘⌫</kbd>). Deleting a group deletes what is in it. <span class="menu">Edit ▸ Undo</span> (<kbd>⌘Z</kbd>) brings it all back.</p>
+
+<h2 id="lock">Hide and lock</h2>
+<p>Each row in the list has an eye on the left and a padlock on the right. Click them to hide or lock that layer.</p>
+<ul>
+  <li><span class="menu">Layer ▸ Hide</span> (<kbd>⇧⌘L</kbd>) hides the selection, and the same command shows it again. A hidden layer isn't drawn or exported.</li>
+  <li><span class="menu">Layer ▸ Lock</span> (<kbd>⌘L</kbd>) stops the selection being moved, resized or turned on the canvas, so it can't be knocked out of place. You can still change it in the inspector. Everything in a locked group is locked with it.</li>
+</ul>
+
+<h2 id="groups">Groups</h2>
+<p>Select two or more layers at the same level (all at the top, or all in the same group) and choose <span class="menu">Layer ▸ Group</span> (<kbd>⌘G</kbd>). The group takes their place in the list, with them inside it. A group moves, hides and locks as one.</p>
+<p>To take the layers back out, select the group and choose <span class="menu">Layer ▸ Ungroup</span> (<kbd>⇧⌘G</kbd>), or click <strong>Ungroup</strong> in the inspector.</p>
+<p>Groups matter when you export for Icon Composer. Each group at the top level becomes an Icon Composer group, with its own <a href="inspector.html#glass">Liquid Glass</a> settings. A group inside another group goes with the outer one.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

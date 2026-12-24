@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color, degradados y fusión</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Ayuda de Iconoclastic</a></nav>
+<h1 id="top">Color, degradados y fusión</h1>
+<p class="lede">Las formas, el texto y los símbolos tienen cada uno un relleno y un trazo, y cada capa tiene una opacidad y un modo de fusión. El lienzo tiene un fondo propio.</p>
+
+<h2 id="pick">Elegir un color</h2>
+<p>Haz clic en una muestra de color del inspector para abrir la ventana Colores. Además de ruedas, reguladores y paletas, tiene una lupa que toma un color de cualquier lugar de la pantalla.</p>
+
+<h2 id="fill">Rellenos</h2>
+<p>En la sección <strong>Relleno y trazo</strong> de una capa, o en la sección <strong>Lienzo</strong> sin nada seleccionado, elige <strong>Sólido</strong> para un color o <strong>Degradado</strong> para una transición entre varios.</p>
+
+<h2 id="gradients">Degradados</h2>
+<ul>
+  <li><strong>Estilo</strong> es <strong>Lineal</strong>, una transición en una dirección, o <strong>Radial</strong>, una transición desde el centro hacia fuera.</li>
+  <li><strong>Ángulo</strong> gira un degradado lineal.</li>
+  <li>Cada <strong>parada</strong> es un color y el lugar que ocupa en el degradado. Su muestra de color está a la izquierda de su fila y el regulador fija su lugar. Haz clic en <strong>Añadir parada</strong> para añadir otra, o en el botón de quitar junto a una parada para eliminarla.</li>
+</ul>
+<figure><img src="images/gradient.png" width="371" height="727" alt="El inspector de una capa de texto rellena con un degradado lineal de azul a violeta, con un selector de color y una posición para cada parada."></figure>
+
+<h2 id="stroke">Trazos</h2>
+<p>Define un color de <strong>Trazo</strong> y un <strong>Grosor del trazo</strong> para contornear una capa. El trazo de una forma sigue su borde, el del texto rodea cada letra, y el de un símbolo es un contorno del mismo grosor todo alrededor. Un grosor de 0 significa sin trazo. El regulador llega a 20; escribe un número en el campo para más.</p>
+
+<h2 id="opacity">Opacidad y fondo</h2>
+<p>En la sección <strong>Apariencia</strong>, <strong>Opacidad</strong> hace translúcida una capa entera, y <strong>Fondo</strong> llena el marco de la capa con un color detrás de su contenido.</p>
+
+<h2 id="blend">Modos de fusión</h2>
+<p><strong>Modo de fusión</strong> decide cómo se combina una capa con lo que tiene debajo: <strong>Normal</strong>, <strong>Multiplicar</strong>, <strong>Trama</strong>, <strong>Superponer</strong>, <strong>Oscurecer</strong>, <strong>Aclarar</strong>, <strong>Luz suave</strong>, <strong>Luz fuerte</strong>, <strong>Más oscuro</strong> o <strong>Más claro</strong>.</p>
+<p>Un conjunto de iconos incorpora la fusión a sus imágenes. Un archivo de Icon Composer mantiene cada capa separada y le indica a Icon Composer el modo, para que la fusión la haga el sistema.</p>
+
+<h2 id="merge">Combinar con la capa inferior</h2>
+<p>Este ajuste solo importa cuando exportas para Icon Composer. Allí cada capa se convierte en su propio panel de cristal, y dos paneles que se solapan muestran una costura donde se cruzan. Activa <strong>Combinar con la capa inferior</strong> para exportar una capa como parte de la de debajo, de modo que las dos se lean como una sola forma.</p>
+
+<h2 id="versions">Colores oscuros y tintados</h2>
+<p>Los colores, la opacidad, los modos de fusión y la visibilidad pueden ser distintos en las versiones oscura y tintada del icono. Consulta <a href="appearances.html">Iconos oscuros y tintados</a>.</p>
+
+<footer><a href="index.html">Ayuda de Iconoclastic</a></footer>
+</main>
+</body>
+</html>

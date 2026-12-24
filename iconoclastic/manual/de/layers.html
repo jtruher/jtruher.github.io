@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebenen und Gruppen</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic-Hilfe</a></nav>
+<h1 id="top">Ebenen und Gruppen</h1>
+<p class="lede">Die Ebenenliste links zeigt alle Ebenen, die oberste zuerst. Ebenen weiter oben in der Liste werden vor denen darunter gezeichnet.</p>
+<figure><img src="images/layers.png" width="260" height="393" alt="Die Ebenenliste mit den geöffneten Gruppen „Bleistift“ und „Seite“ und der ausgewählten Ebene „Buchstaben“."></figure>
+
+<h2 id="select">Ebenen auswählen</h2>
+<ul>
+  <li>Klicke auf eine Ebene in der Liste oder auf der Arbeitsfläche, um sie auszuwählen.</li>
+  <li>Klicke mit gedrückter Umschalt- oder Befehlstaste, um eine Ebene zur Auswahl hinzuzufügen oder aus ihr zu entfernen.</li>
+  <li>Wähle <span class="menu">Bearbeiten ▸ Alles auswählen</span> (<kbd>⌘A</kbd>), um alle Ebenen auszuwählen.</li>
+  <li>Drücke <kbd>Esc</kbd>, wähle <span class="menu">Bearbeiten ▸ Auswahl aufheben</span> (<kbd>⇧⌘A</kbd>) oder klicke auf eine leere Stelle der Arbeitsfläche, um nichts auszuwählen.</li>
+</ul>
+<p>Sind mehrere Ebenen ausgewählt, zeigt der Inspektor die Einstellungen der obersten, und eine Änderung dort gilt für alle.</p>
+
+<h2 id="rename">Eine Ebene umbenennen</h2>
+<p>Doppelklicke auf ihren Namen in der Liste, tippe und drücke <kbd>Return</kbd>. Oder ändere den <strong>Namen</strong> im Inspektor.</p>
+
+<h2 id="order">Die Reihenfolge ändern</h2>
+<ul>
+  <li>Ziehe eine Ebene in der Liste nach oben oder unten. Lege sie auf einer Gruppe ab, um sie hineinzulegen.</li>
+  <li>Wähle <span class="menu">Ebene ▸ Nach vorne</span> (<kbd>⌘]</kbd>) oder <span class="menu">Ebene ▸ Nach hinten</span> (<kbd>⌘[</kbd>), um die ausgewählte Ebene um eine Stelle zu verschieben.</li>
+</ul>
+
+<h2 id="copy">Duplizieren, kopieren und einsetzen</h2>
+<ul>
+  <li><span class="menu">Ebene ▸ Ebene duplizieren</span> (<kbd>⌘D</kbd>) legt eine Kopie der Auswahl direkt darüber, ein Stück nach unten und rechts versetzt.</li>
+  <li><span class="menu">Bearbeiten ▸ Kopieren</span> (<kbd>⌘C</kbd>) und <span class="menu">Bearbeiten ▸ Einsetzen</span> (<kbd>⌘V</kbd>) kopieren Ebenen innerhalb eines Dokuments oder in ein anderes. Eingesetzte Ebenen kommen nach oben und sind ausgewählt. In einem anderen Dokument landen sie dort, wo sie waren; im selben rücken sie nach unten und rechts, damit du sie siehst.</li>
+  <li><span class="menu">Bearbeiten ▸ Ausschneiden</span> (<kbd>⌘X</kbd>) kopiert die Auswahl und entfernt sie.</li>
+</ul>
+<p>Kopierst du eine Gruppe, wird alles darin mitkopiert. Eine Ebene, die du aus einer Gruppe kopierst, wird für sich auf oberster Ebene eingesetzt.</p>
+
+<h2 id="arrange">Ausrichten, verteilen und spiegeln</h2>
+<p>Das Menü <span class="menu">Ebene</span> richtet die Auswahl aus und spiegelt sie. Dabei zählt jeweils, was eine Ebene auf der Arbeitsfläche bedeckt: Eine gedrehte Ebene wird nach dem ausgerichtet, was du siehst, und eine Gruppe bewegt sich als Ganzes.</p>
+<ul>
+  <li><span class="menu">Ebene ▸ Ausrichten</span> richtet die ausgewählten Ebenen an ihren linken Kanten, Mittellinien, rechten Kanten, oberen Kanten, waagerechten Mitten oder unteren Kanten aus. Mehrere Ebenen richten sich aneinander aus; eine einzelne Ebene richtet sich an der Arbeitsfläche aus, sodass <span class="menu">Zentriert</span> und <span class="menu">Mitte</span> sie in die Mitte des Icons setzen.</li>
+  <li><span class="menu">Ebene ▸ Verteilen</span> verteilt drei oder mehr Ebenen gleichmäßig über die Breite oder Höhe der Arbeitsfläche. Die beiden äußersten bleiben, wo sie sind, und die anderen rücken so, dass die Abstände dazwischen alle gleich sind.</li>
+  <li><span class="menu">Ebene ▸ Horizontal spiegeln</span> und <span class="menu">Vertikal spiegeln</span> spiegeln die Auswahl. Eine einzelne Ebene wird an Ort und Stelle gespiegelt; mehrere Ebenen oder eine Gruppe werden als Ganzes gespiegelt und tauschen dabei die Plätze über die Mitte hinweg. Die Tasten <a href="inspector.html#transform">Spiegeln</a> im Inspektor tun dasselbe.</li>
+</ul>
+<p>Eine geschützte Ebene bewegt sich nicht, aber die anderen richten sich trotzdem an ihr aus. Jeder Befehl lässt sich mit einem Schritt widerrufen.</p>
+
+<h2 id="delete">Ebenen löschen</h2>
+<p>Drücke <kbd>⌫</kbd>, wenn die Arbeitsfläche oder die Ebenenliste vorne ist, oder wähle <span class="menu">Ebene ▸ Ebene löschen</span> (<kbd>⌘⌫</kbd>). Löschst du eine Gruppe, wird alles darin mitgelöscht. <span class="menu">Bearbeiten ▸ Widerrufen</span> (<kbd>⌘Z</kbd>) holt alles zurück.</p>
+
+<h2 id="lock">Ausblenden und schützen</h2>
+<p>Jede Zeile in der Liste hat links ein Auge und rechts ein Vorhängeschloss. Klicke darauf, um diese Ebene auszublenden oder zu schützen.</p>
+<ul>
+  <li><span class="menu">Ebene ▸ Ausblenden</span> (<kbd>⇧⌘L</kbd>) blendet die Auswahl aus, und derselbe Befehl blendet sie wieder ein. Eine ausgeblendete Ebene wird weder gezeichnet noch exportiert.</li>
+  <li><span class="menu">Ebene ▸ Schützen</span> (<kbd>⌘L</kbd>) verhindert, dass die Auswahl auf der Arbeitsfläche bewegt, skaliert oder gedreht wird, damit sie nicht versehentlich verrutscht. Im Inspektor kannst du sie weiterhin ändern. Alles in einer geschützten Gruppe ist mit geschützt.</li>
+</ul>
+
+<h2 id="groups">Gruppen</h2>
+<p>Wähle zwei oder mehr Ebenen auf derselben Stufe aus (alle auf oberster Ebene oder alle in derselben Gruppe) und wähle <span class="menu">Ebene ▸ Gruppieren</span> (<kbd>⌘G</kbd>). Die Gruppe nimmt ihren Platz in der Liste ein, mit ihnen darin. Eine Gruppe wird als Ganzes bewegt, ausgeblendet und geschützt.</p>
+<p>Um die Ebenen wieder herauszunehmen, wähle die Gruppe aus und wähle <span class="menu">Ebene ▸ Gruppierung aufheben</span> (<kbd>⇧⌘G</kbd>), oder klicke im Inspektor auf <strong>Gruppierung aufheben</strong>.</p>
+<p>Gruppen sind wichtig, wenn du für Icon Composer exportierst. Jede Gruppe auf oberster Ebene wird zu einer Icon Composer-Gruppe mit eigenen Einstellungen für <a href="inspector.html#glass">Liquid Glass</a>. Eine Gruppe in einer anderen Gruppe gehört zur äußeren.</p>
+
+<footer><a href="index.html">Iconoclastic-Hilfe</a></footer>
+</main>
+</body>
+</html>

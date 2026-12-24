@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The inspector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">The inspector</h1>
+<p class="lede">The pane on the right shows the settings of what's selected, in sections. Which sections appear depends on the kind of layer.</p>
+
+<h2 id="numbers">Typing numbers</h2>
+<p>Every slider has a field beside it. Type a number and press <kbd>Return</kbd> or <kbd>Tab</kbd>. You can leave off the unit, so <code>45</code> in an angle field means 45°. A number outside what a setting allows is brought into range: an opacity over 100% becomes 100%, and an angle of 370° becomes 10°. Some fields go further than their sliders. A font size or a size can be typed up to 4,096.</p>
+<p>Every change can be undone with <span class="menu">Edit ▸ Undo</span> (<kbd>⌘Z</kbd>). Dragging a slider is one step.</p>
+
+<h2 id="appearance-picker">Icon Appearance</h2>
+<p>At the top: <strong>Any</strong>, <strong>Dark</strong> or <strong>Tinted</strong>, the version of the icon the canvas shows and the inspector edits. See <a href="appearances.html">Dark and tinted icons</a>.</p>
+
+<h2 id="canvas">Canvas</h2>
+<p>Shown when nothing is selected.</p>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Fill</td><td>Solid or Gradient: the background behind every layer.</td></tr>
+  <tr><td>Color, or a gradient's rows</td><td>See <a href="color.html#gradients">Gradients</a>.</td></tr>
+  <tr><td>Reset to Any</td><td>In the Dark or Tinted version, drops that version's background so it follows Any again.</td></tr>
+</table>
+
+<h2 id="layer">Layer</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Name</td><td>The name in the layer list. With several layers selected it reads Multiple Layers and can't be changed, as each keeps its own name.</td></tr>
+  <tr><td>Visible</td><td>Whether the layer is drawn and exported, in the version you're editing.</td></tr>
+  <tr><td>Locked</td><td>Stops the layer being moved, resized or turned on the canvas.</td></tr>
+</table>
+
+<h2 id="transform">Transform</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Position</td><td>X and Y of the layer's middle, from the canvas's top-left corner.</td></tr>
+  <tr><td>Size</td><td>Width and height of the layer's frame before it's turned.</td></tr>
+  <tr><td>Rotation</td><td>The angle, clockwise, from 0° to 359°.</td></tr>
+  <tr><td>Flip</td><td>Mirrors the selection left to right, or top to bottom, as <a href="layers.html#arrange">Layer ▸ Flip</a> does. A flipped layer's content is drawn mirrored, and its rotation turns the other way.</td></tr>
+</table>
+
+<h2 id="appearance">Appearance</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Background</td><td>A color filling the layer's frame behind its content.</td></tr>
+  <tr><td>Opacity</td><td>How see-through the whole layer is.</td></tr>
+  <tr><td>Blend Mode</td><td>How the layer combines with what's beneath. See <a href="color.html#blend">Blend modes</a>.</td></tr>
+  <tr><td>Merge Into Layer Below</td><td>For Icon Composer export: exports the layer as part of the one beneath. See <a href="color.html#merge">Merge Into Layer Below</a>.</td></tr>
+</table>
+
+<h2 id="text">Text</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Content</td><td>The words. Press <kbd>Return</kbd> for a new line.</td></tr>
+  <tr><td>Font</td><td>Any font installed on your Mac, by its name in your language where it has one.</td></tr>
+  <tr><td>Font Size</td><td>In points. Type past the slider's 512 if you need to.</td></tr>
+</table>
+
+<h2 id="image">Image</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Image</td><td><strong>Choose…</strong> replaces the picture.</td></tr>
+  <tr><td>Scaling</td><td>Aspect Fit shows the whole picture inside the frame; Aspect Fill fills the frame and crops what's left over.</td></tr>
+  <tr><td>Nearest Neighbor</td><td>Scales without smoothing, keeping pixel art's hard edges.</td></tr>
+</table>
+
+<h2 id="symbol">Symbol</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Symbol</td><td><strong>Choose…</strong> opens the symbol picker.</td></tr>
+  <tr><td>Style</td><td>Thin, Light, Regular, Bold, Fill or Duotone. See <a href="layer-kinds.html#symbols">Symbols</a>.</td></tr>
+  <tr><td>Back</td><td>Duotone only: Lighter Fill, or Own Color.</td></tr>
+</table>
+
+<h2 id="shape">Shape</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Type</td><td>Rectangle, Rounded Rect, Circle, Ellipse, Capsule, Triangle, Polygon, Ring or Line.</td></tr>
+  <tr><td>Corner Radius</td><td>Rounded Rect only.</td></tr>
+  <tr><td>Sides</td><td>Polygon only: 3 to 12.</td></tr>
+  <tr><td>Inner Radius</td><td>Ring only: the hole, as a share of the ring's size.</td></tr>
+  <tr><td>Start Angle, End Angle</td><td>Ring only: draw part of the ring, as an arc.</td></tr>
+</table>
+<p>A line has a <strong>Line</strong> section instead of Fill &amp; Stroke, with its <strong>Color</strong> and <strong>Thickness</strong>.</p>
+
+<h2 id="fill-stroke">Fill &amp; Stroke</h2>
+<p>For shapes, text and symbols. <strong>Fill</strong> is Solid or Gradient; then the color or the gradient's rows; then <strong>Stroke</strong>, its color, and <strong>Stroke Width</strong>. See <a href="color.html">Color, gradients and blending</a>.</p>
+<p>A duotone symbol whose back has its own color also has a <strong>Back</strong> color here, and its solid fill is labeled <strong>Front</strong>.</p>
+
+<h2 id="filter">Filter</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Type</td><td>Which filter. See <a href="layer-kinds.html#filters">Filters</a> for the list.</td></tr>
+  <tr><td>Intensity, Radius, Angle, Color</td><td>Whichever of these the chosen filter uses.</td></tr>
+</table>
+
+<h2 id="group">Group</h2>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Contains</td><td>How many layers are in the group.</td></tr>
+  <tr><td>Ungroup</td><td>Takes the layers out of the group and removes it.</td></tr>
+</table>
+
+<h2 id="glass">Liquid Glass</h2>
+<p>Shown for groups at the top level. These settings are written to an Icon Composer file, where Icon Composer and the system draw the glass. The canvas doesn't show it: choose <span class="menu">View ▸ Icon Composer Preview</span> to see it.</p>
+<table class="fields">
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Specular Highlights</td><td>The bright edge drawn round the group.</td></tr>
+  <tr><td>Placement</td><td>Automatic, Inside or Outside: whether the highlight sits just inside the group's edge or just outside it. Only this year's design draws the difference.</td></tr>
+  <tr><td>Refraction</td><td>Bends what's behind the group, picking up its color and shape.</td></tr>
+  <tr><td>Strength</td><td>How much it bends.</td></tr>
+  <tr><td>Depth</td><td>From a bend at the edges only to a lens across the whole group.</td></tr>
+</table>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

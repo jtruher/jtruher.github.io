@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark and tinted icons</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic Help</a></nav>
+<h1 id="top">Dark and tinted icons</h1>
+<p class="lede">iOS and macOS show app icons three ways: as designed, in Dark Mode, and tinted to a color the user chooses. An Iconoclastic document can hold a version of the icon for each.</p>
+
+<h2 id="three">Any, Dark and Tinted</h2>
+<ul>
+  <li><strong>Any</strong> is the icon itself, and what the other two start from.</li>
+  <li><strong>Dark</strong> is what's shown in Dark Mode.</li>
+  <li><strong>Tinted</strong> is what's shown when the user tints their icons.</li>
+</ul>
+<figure><img src="images/appearances.png" width="704" height="222" alt="The same icon three times: Any, a sunrise; Dark, a night sky with stars that only it shows; and Tinted."></figure>
+<p>Choose which one to see and edit with the toolbar's <strong>Any</strong>, <strong>Dark</strong> and <strong>Tinted</strong> buttons, the <strong>Icon Appearance</strong> control at the top of the inspector, or <span class="menu">View ▸ Any Appearance</span>, <span class="menu">Dark Appearance</span> and <span class="menu">Tinted Appearance</span> (<kbd>⌘1</kbd>, <kbd>⌘2</kbd>, <kbd>⌘3</kbd>).</p>
+
+<h2 id="edit">Make a dark or tinted version</h2>
+<p>Switch to Dark or Tinted, then change what should be different. While you do, the inspector's section headings show which version you're editing.</p>
+<p>These settings can differ between versions:</p>
+<ul>
+  <li>Fills, strokes and layer backgrounds</li>
+  <li>The canvas background</li>
+  <li>A filter's color</li>
+  <li>Opacity, blend mode, and whether a layer is visible</li>
+</ul>
+<p>Everything else (where layers are, their size and angle, the text, the font, the symbol, the shape) is shared by all three. Moving a layer in the Dark version moves it in every version.</p>
+<p>A setting you haven't changed in a version follows <strong>Any</strong>, so later changes to Any carry through. To drop a dark or tinted canvas background and follow Any again, click <strong>Reset to Any</strong> in the Canvas section.</p>
+
+<h2 id="export">How they export</h2>
+<p><span class="menu">File ▸ Export Icon Set…</span> writes a dark and a tinted set of images alongside the main one, for each version the document has.</p>
+<p>An Icon Composer file holds only the Any version. Icon Composer and the system make the dark, tinted and clear versions from it themselves, and the export tells you if your document had dark or tinted changes it couldn't include. To see what they'll look like, choose <span class="menu">View ▸ Icon Composer Preview</span>. See <a href="export.html">Export your icon</a>.</p>
+
+<footer><a href="index.html">Iconoclastic Help</a></footer>
+</main>
+</body>
+</html>

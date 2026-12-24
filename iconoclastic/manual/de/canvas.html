@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auf der Arbeitsfläche arbeiten</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="index.html">Iconoclastic-Hilfe</a></nav>
+<h1 id="top">Auf der Arbeitsfläche arbeiten</h1>
+<p class="lede">Die Arbeitsfläche zeigt das Icon so, wie es exportiert wird. Wähle dort eine Ebene aus, um sie direkt zu bewegen, zu skalieren oder zu drehen, auf Wunsch mit einem Raster darüber, an dem du sie platzierst.</p>
+
+<h2 id="move">Ebenen bewegen</h2>
+<ul>
+  <li>Ziehe eine oder mehrere ausgewählte Ebenen, um sie zu bewegen.</li>
+  <li>Drücke eine Pfeiltaste, um die Auswahl um einen Punkt zu bewegen, oder Umschalt und eine Pfeiltaste für zehn. Eine Reihe von Tastendrücken lässt sich mit einem Schritt widerrufen.</li>
+  <li>Für eine genaue Position gibst du sie unter <strong>Position</strong> im Inspektor ein.</li>
+</ul>
+
+<h2 id="snap">Einrasten und Hilfslinien</h2>
+<p>Beim Ziehen rastet eine Ebene mit ihren Kanten und ihrer Mitte an den Rändern und der Mitte der Arbeitsfläche ein, an anderen Ebenen und an den Linien des Rasters, wenn eines eingeblendet ist. Eine Linie zeigt, woran sie eingerastet ist. Halte beim Ziehen die Befehlstaste gedrückt, um sie frei zu bewegen, ohne Einrasten.</p>
+
+<h2 id="grid">Raster</h2>
+<p>Wähle ein Raster unter <span class="menu">Darstellung ▸ Raster</span>, um es über die Arbeitsfläche zu legen. Ein Raster dient zum Platzieren von Ebenen: Es ist nie Teil des Icons, und es bleibt für alle Fenster eingeblendet, bis du <span class="menu">Keins</span> wählst.</p>
+<ul>
+  <li><strong>Konstruktionslinien</strong> ist ein Konstruktionsraster für ein Motiv in der Mitte des Icons: Linien durch die Mitte und über die Ecken, drei Kreise, ein Quadrat und ein hohes und ein breites Rechteck. Eine mittig platzierte Form, die eine davon ausfüllt, hat denselben Abstand zum Rand wie die anderen, sodass eine Reihe von Icons gleich groß wirkt.</li>
+  <li><strong>Quadratisch</strong> sind Linien im Abstand von einem Sechzehntel der Arbeitsfläche, jede vierte kräftiger, zum Ausrichten und gleichmäßigen Verteilen.</li>
+</ul>
+<figure><img src="images/grid.png" width="427" height="427" alt="Das Raster „Konstruktionslinien“ über einem Icon: Linien durch die Mitte und über die Ecken, drei Kreise, ein Quadrat und zwei Rechtecke, mit einer ausgewählten Kachel."></figure>
+<p>Ebenen rasten beim Ziehen an den Linien des Rasters ein und an den Kanten jeder Konstruktionsform, auch am Quadrat um jeden Kreis.</p>
+
+<h2 id="resize">Skalieren</h2>
+<p>Eine ausgewählte Ebene hat Griffe an ihren Ecken und in der Mitte jeder Seite. Ziehe einen davon, um die Größe der Ebene zu ändern; die gegenüberliegende Seite oder Ecke bleibt, wo sie ist. Halte beim Ziehen einer Ecke die Umschalttaste gedrückt, um die Proportionen der Ebene beizubehalten. Ziehst du eine Ecke einer Textebene, wird die Schrift mitskaliert.</p>
+
+<h2 id="rotate">Drehen</h2>
+<p>Ziehe den runden Griff über einer ausgewählten Ebene, um sie um ihre Mitte zu drehen. Der Winkel wird beim Ziehen neben dem Griff angezeigt. Nahe einer Vierteldrehung rastet die Ebene gerade ein, und mit gedrückter Umschalttaste dreht sie sich in Schritten von 15°. Für einen genauen Winkel gibst du ihn unter <strong>Drehung</strong> im Inspektor ein.</p>
+
+<h2 id="trackpad">Trackpad-Gesten</h2>
+<ul>
+  <li>Ziehe mit zwei Fingern auf oder zu, wenn eine Ebene ausgewählt ist, um ihre Größe zu ändern, und drehe zwei Finger, um sie zu drehen.</li>
+  <li>Ziehe zwei Finger auf oder zu, wenn nichts oder mehrere Ebenen ausgewählt sind, um die Arbeitsfläche um den Punkt zwischen deinen Fingern zu zoomen.</li>
+  <li>Scrolle mit zwei Fingern, um eine vergrößerte Arbeitsfläche zu verschieben.</li>
+</ul>
+
+<h2 id="zoom">Zoomen</h2>
+<p>Ein neues Fenster zeigt das ganze Icon. Für einen genaueren Blick:</p>
+<ul>
+  <li><span class="menu">Darstellung ▸ Vergrößern</span> (<kbd>⌘+</kbd>) und <span class="menu">Darstellung ▸ Verkleinern</span> (<kbd>⌘−</kbd>) gehen Stufen von 12,5 % bis 800 % durch.</li>
+  <li><span class="menu">Darstellung ▸ Originalgröße</span> (<kbd>⌘0</kbd>) zeigt für jedes Pixel des Icons in voller Größe einen Punkt auf dem Bildschirm.</li>
+  <li><span class="menu">Darstellung ▸ An Fenster anpassen</span> (<kbd>⌘9</kbd>) zeigt wieder das ganze Icon.</li>
+</ul>
+<p>Ab 200 % wird jedes Pixel des Icons als Quadrat gezeichnet statt geglättet, sodass du genau die Pixel siehst, die ein Export enthält.</p>
+
+<h2 id="appearance">Welche Version gezeigt wird</h2>
+<p>Die Tasten <strong>Standard</strong>, <strong>Dunkel</strong> und <strong>Getönt</strong> in der Symbolleiste sowie <span class="menu">Darstellung ▸ Standard-Erscheinungsbild</span>, <span class="menu">Dunkles Erscheinungsbild</span> und <span class="menu">Getöntes Erscheinungsbild</span> (<kbd>⌘1</kbd>, <kbd>⌘2</kbd>, <kbd>⌘3</kbd>) bestimmen, welche Version des Icons die Arbeitsfläche zeigt und der Inspektor bearbeitet. Siehe <a href="appearances.html">Dunkle und getönte Icons</a>.</p>
+
+<footer><a href="index.html">Iconoclastic-Hilfe</a></footer>
+</main>
+</body>
+</html>
